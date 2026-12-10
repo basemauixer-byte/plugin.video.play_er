@@ -1,0 +1,625 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+
+
+<addon id="plugin.video.play_er"
+       version="25.70.48"
+       name="[B][COLOR orange]| PLAY.ER |[/COLOR][/B]"
+       provider-name="[COLOR orange][  Mau!X ER  ][/COLOR]">
+
+
+    <requires>
+        <import addon="xbmc.python" version="3.1.0"/>
+        <import addon="script.module.myconnpy" version="8.0.33"/>
+        <import addon="script.module.requests" version="2.31.0"/>
+        <import addon="script.module.beautifulsoup4" version="4.12.2"/>
+
+        <!-- <import addon="script.yatse.kodi" version="10.00.00" optional="true"/> -->
+        <!-- <import addon="plugin.video.tube_er" version="10.00.00" optional="true"/> -->
+
+        <!-- <import addon="skin.arctic.fuse.3" version="3.2.9" optional="true"/> -->
+        <!-- <import addon="script.skinvariables" version="2.2.1" optional="true"/> -->
+        <!-- <import addon="plugin.video.themoviedb.helper" version="6.15.6" optional="true"/> -->
+        <!-- <import addon="service.upnext" version="9.0.21" optional="true"/> -->
+    </requires>
+
+
+    <extension point="xbmc.python.pluginsource" library="main.py">
+        <provides>video</provides>
+    </extension>
+
+
+    <extension point="xbmc.service" library="service.py"/>
+
+
+    <extension point="xbmc.addon.metadata">
+
+
+        <summary lang="cs_cz">[COLOR orange][ FUCKING ] PLAY.ER : MULTI-PROVIDER VIDEO AI SEARCH &amp; SMART PLAYBACK[/COLOR]</summary>
+        <summary lang="en_gb">[COLOR orange][ FUCKING ] PLAY.ER : MULTI-PROVIDER VIDEO AI SEARCH &amp; SMART PLAYBACK[/COLOR]</summary>
+
+
+        <description lang="cs_cz">
+            [B][COLOR orange][  P L A Y . E R  ][/COLOR][/B]
+            • Multimediální addon pro Kodi 22 PIERS s vyhledáváním zdrojů, katalogy a chytrým přehráváním.
+            • RunPlugin(plugin://plugin.video.play_er/?action=show_stream_menu)
+
+            [B][COLOR orange][  VYHLEDÁVÁNÍ A PŘEHRÁVÁNÍ  ][/COLOR][/B]
+            • Souběžné vyhledávání zdrojů u providerů Prehraj.to a Webshare.
+            • Inteligentní filtry názvů, kvality, jazyka a zahrnutých či vyloučených výrazů.
+            • Výběr zdroje, rychlé přehrání, playlisty filmů a seriálů a automatické pokračování.
+            • Předběžné vyhledávání, volitelné filtrování playlistů a automatické snížení kvality při potížích.
+            • Správce seriálů, evidence epizod, historie přehrávání a seznam Sledovat později.
+
+            [B][COLOR orange][  KATALOGY A SLUŽBY  ][/COLOR][/B]
+            • TMDB: vyhledávání a katalogy filmů, seriálů, žánrů, osobností, poskytovatelů a doporučení.
+            • ČSFD: žebříčky, kategorie a denní tipy.
+            • TRAKT.TV: historie, seznamy a sledovaní uživatelé, kalendář, rozkoukané pořady a scrobbling.
+            • STREMIO: katalogy, žebříčky, studia, dabing a vyhledávání.
+            • TMDBHelper: PLAY.ER playery pro výběr zdroje, automatické přehrání a textové hledání.
+
+            [B][COLOR orange][  DOPLŇKOVÉ FUNKCE  ][/COLOR][/B]
+            • AI doporučení a hledání podobných titulů přes Gemini s podporou OpenRouter fallbacku.
+            • Upozornění na nové epizody, komunitní sdílení položek a Telegram reporty či zálohy složek.
+            • Lokální cache SQLite nebo MySQL, nastavitelné menu, statistiky a diagnostika připojení.
+
+            ••• Zdrojový kód je dostupný pod licencí GPL 3.0 •••
+        </description>
+
+
+        <description lang="en_gb">
+            [B][COLOR orange][  P L A Y . E R  ][/COLOR][/B]
+            • Multimedia addon for Kodi 22 PIERS with source search, catalogs and smart playback.
+            • RunPlugin(plugin://plugin.video.play_er/?action=show_stream_menu)
+
+            [B][COLOR orange][  SEARCH AND PLAYBACK  ][/COLOR][/B]
+            • Search sources from Prehraj.to and Webshare, with optional multi-provider search.
+            • Smart title, quality, language, include and exclude filters.
+            • Source selection, quick play, movie and TV show playlists, and automatic continuation.
+            • Optional pre-emptive search, playlist filters and automatic quality downgrade on playback issues.
+            • TV show manager, episode tracking, playback history and a Watch Later list.
+
+            [B][COLOR orange][  CATALOGS AND SERVICES  ][/COLOR][/B]
+            • TMDB: search and catalogs for movies, TV shows, genres, people, providers and recommendations.
+            • CSFD: charts, categories and daily picks.
+            • TRAKT.TV: history, lists and followed users, calendar, in-progress shows and scrobbling.
+            • STREMIO: catalogs, charts, studios, dubbed content and search.
+            • TMDBHelper: PLAY.ER players for source selection, autoplay and text search.
+
+            [B][COLOR orange][  EXTRA FEATURES  ][/COLOR][/B]
+            • AI recommendations and similar-title search through Gemini with OpenRouter fallback support.
+            • New episode alerts, community item sharing, and Telegram reports or folder backups.
+            • Local SQLite or MySQL cache, configurable menus, system metrics and connection diagnostics.
+
+            ••• Source code is available under the GPL 3.0 license •••
+        </description>
+
+
+        <news>
+            • SKIP: upravené popisky a výchozí hodnoty MANUAL, informace pro RECAP.
+
+            [B][COLOR orange][  UPDATE 25.70.46  ][/COLOR][/B]
+            • Úvodní akce v kategorii CREDITS se jmenuje OTEVŘÍT : INTRO MANAGER.
+            • V nastavení Telegramu je celý popisek tučný pouze u oranžového tlačítka pro otevření panelu.
+
+            [B][COLOR orange][  UPDATE 25.70.45  ][/COLOR][/B]
+            • Výzva Credits zobrazuje identifikaci další epizody. Intro, Recap i Credits uvádějí barevný stav databáze.
+            • Sjednocená tlačítka SKIP, DISABLE a SETUP. Zdroj ONLINE je ve všech sloupcích zelený.
+            • Modré tlačítko v nastavení Skip otevírá databázi časů.
+
+            [B][COLOR orange][  UPDATE 25.70.44  ][/COLOR][/B]
+            • Samostatná kategorie CREDITS sdružuje Intro, Recap a Credits.
+            • Sjednocené popisky ve Streamingu, Providers, View Mode, TMDBHELP a Telegramu.
+
+            [B][COLOR orange][  UPDATE 25.70.43  ][/COLOR][/B]
+            • Stream Dashboard sjednocuje nastavení predikce a přesouvá časování do společné nabídky Skip.
+            • Intro, Recap a Credits mají jednotné výzvy a odpočítávají podle pozice videa.
+            • Database Manager umožňuje měřit Recap a označit začátek Credits pro jednotlivé epizody.
+
+            [B][COLOR orange][  UPDATE 25.70.42  ][/COLOR][/B]
+            • Skip Recap může následovat po Skip Intro. Přehrávání zachová mezeru mezi segmenty.
+
+            [B][COLOR orange][  UPDATE 25.70.41  ][/COLOR][/B]
+            • Intro, Recap a Credits mají samostatnou volbu pro automatické přeskočení neověřených časů po odpočtu.
+
+            [B][COLOR orange][  UPDATE 25.70.40  ][/COLOR][/B]
+            • Skip Intro při timeoutu počká na inicializaci okna a u spolehlivých odhadů používá automatický skok podle nastavení.
+
+            [B][COLOR orange][  UPDATE 25.70.39  ][/COLOR][/B]
+            • Stream Dashboard otevírá společná nastavení Skip Intro, Recap a Credits s časovými posuvníky.
+            • Výchozí odpočet Skip Credits je 10 sekund.
+
+            [B][COLOR orange][  UPDATE 25.70.38  ][/COLOR][/B]
+            • SkipDB je primární zdroj, IntroDB doplňuje chybějící údaje.
+            • Skip Recap má vlastní aktivaci, časování a výchozí akci.
+            • Skip Intro, Recap i Credits mají samostatný přepínač pro automatické přeskočení odhadů.
+
+            [B][COLOR orange][  UPDATE 25.70.37  ][/COLOR][/B]
+            • Skip Recap preferuje SkipDB při srovnatelné kvalitě a při chybějících časech nabízí potvrzovaný odhad.
+
+            [B][COLOR orange][  UPDATE 25.70.36  ][/COLOR][/B]
+            • AUTOMATIC Skip Intro podporuje rekapitulace ze snapshotů i API.
+            • Přepínač SKIP INTRO + SKIP RECAP je výchozím nastavením zapnutý.
+
+            [B][COLOR orange][  UPDATE 25.70.35  ][/COLOR][/B]
+            • Skip Intro a Skip Credits mají vlastní ruční a automatický režim.
+            • Automatický režim používá místní exporty IntroDB a SkipDB, online fallback a potvrzované odhady.
+            • Volitelné adresy a klíče poskytovatelů jsou v nastavení přihlášení.
+            • Contains data from IntroDB (introdb.app), available under the ODbL. SkipDB data: https://skipdb.tv/license.
+
+            [B][COLOR orange][  UPDATE 25.70.34  ][/COLOR][/B]
+            • RE-SET SKIP INTRO vrátí epizodu na začátek a otevře nové měření START / STOP.
+
+            [B][COLOR orange][  UPDATE 25.70.33  ][/COLOR][/B]
+            • Dialogy Skip Intro nezobrazují název seriálu.
+
+            [B][COLOR orange][  UPDATE 25.70.32  ][/COLOR][/B]
+            • Upravené české texty Skip Intro a sjednocený vzhled nastavení.
+
+            [B][COLOR orange][  UPDATE 25.70.31  ][/COLOR][/B]
+            • Dialog Skip Intro drží aktivní obsluhu tlačítek Kodi ve vlastním vlákně.
+            • Oddělovač v záhlaví se zobrazuje jen se stavovým textem.
+
+            [B][COLOR orange][  UPDATE 25.70.30  ][/COLOR][/B]
+            • Tlačítko SKIP i odpočet posílají potvrzovaný požadavek na skok na konec intra.
+            • Druhý dialog má nadpis SKIP INTRO DIALOG.
+
+            [B][COLOR orange][  UPDATE 25.70.29  ][/COLOR][/B]
+            • Oba dialogy Skip Intro používají stejný vzhled tlačítek ve skinu AF3.
+            • Drobné korekce pozice při startu epizody nepřeruší odpočet intra.
+
+            [B][COLOR orange][  UPDATE 25.70.28  ][/COLOR][/B]
+            • Po stisku START ukazuje měřicí dialog Skip Intro jen označený čas začátku.
+
+            [B][COLOR orange][  UPDATE 25.70.27  ][/COLOR][/B]
+            • Skip Credits hlídá nastavenou hranici do konce epizody i při aktivním Skip Intro.
+            • Při překryvu se dialog intra zavře a dostane přednost Skip Credits.
+
+            [B][COLOR orange][  UPDATE 25.70.26  ][/COLOR][/B]
+            • První dialog Skip Intro má popisky START / STOP, DISABLE a SETUP.
+
+            [B][COLOR orange][  UPDATE 25.70.25  ][/COLOR][/B]
+            • Druhý dialog Skip Intro nabízí SKIP, DISABLE a SETUP.
+
+            [B][COLOR orange][  UPDATE 25.70.24  ][/COLOR][/B]
+            • Druhý dialog Skip Intro zobrazuje vlastní textové popisky tlačítek ve skinu AF3.
+            • Automatické přeskočení po odpočtu nezávisí na viditelnosti okna a čeká na platnou pozici přehrávače.
+
+            [B][COLOR orange][  UPDATE 25.70.23  ][/COLOR][/B]
+            • Druhý dialog Skip Intro přebírá grafiku přehrávané epizody a používá jednu řadu tlačítek ve stylu Skip Credits.
+            • Správa seriálů nabízí UPRAVIT ČASY a potvrzované smazání uložených údajů Skip Intro.
+
+            [B][COLOR orange][  UPDATE 25.70.22  ][/COLOR][/B]
+            • Měřicí dialog Skip Intro má tři tlačítka v jedné řadě a výchozí fokus na START / STOP.
+
+            [B][COLOR orange][  UPDATE 25.70.21  ][/COLOR][/B]
+            • První nastavení Skip Intro se otevírá při startu epizody a čeká na START a STOP.
+            • Oba dialogy otevírají nastavení předstihu a čekání i správu seriálů s ruční úpravou časů.
+
+            [B][COLOR orange][  UPDATE 25.70.20  ][/COLOR][/B]
+            • Skip Intro s nastavením začátku a konce pro každý seriál a potvrzením před automatickým přeskočením.
+            • Dialogy ve stylu Skip Credits, trvalé lokální uložení a správa vypnutých seriálů v nastavení.
+
+            [B][COLOR orange][  UPDATE 25.70.19  ][/COLOR][/B]
+            • Plakátový seznam zobrazuje oranžovou šipku multistreamu u výsledků PREHRAJ.TO.
+
+            [B][COLOR orange][  UPDATE 25.70.18  ][/COLOR][/B]
+            • Plakátový seznam zobrazuje atributy s mezerami, například [ DAB | TIT | 4K ].
+
+            [B][COLOR orange][  UPDATE 25.70.17  ][/COLOR][/B]
+            • Oddělovací tečky na druhém řádku výchozího plakátového seznamu jsou oranžové.
+
+            [B][COLOR orange][  UPDATE 25.70.16  ][/COLOR][/B]
+            • Plakátový seznam zobrazuje atributy zdroje oranžově a velikost souboru světle zeleně.
+
+            [B][COLOR orange][  UPDATE 25.70.15  ][/COLOR][/B]
+            • Velikost souboru je ve výchozím plakátovém seznamu světle zelená.
+
+            [B][COLOR orange][  UPDATE 25.70.14  ][/COLOR][/B]
+            • Plakátový seznam: dabing, titulky, rozlišení a další atributy zdroje jsou výchozím nastavením na druhém řádku.
+            • Přepínač v nastavení popisků obnoví zobrazení atributů u názvu.
+
+            [B][COLOR orange][  UPDATE 25.70.13  ][/COLOR][/B]
+            • Plakátový seznam zobrazuje poskytovatele velkými písmeny.
+
+            [B][COLOR orange][  UPDATE 25.70.12  ][/COLOR][/B]
+            • Výsledky hledání poskytují AF3 samostatný název a druhý řádek s poskytovatelem, velikostí a délkou podle nastavení.
+            • Zobrazit celý název je v kontextové nabídce výchozím nastavením skryté.
+
+            [B][COLOR orange][  UPDATE 25.70.10  ][/COLOR][/B]
+            • Nová karta TUBE.ER v presetu AF3. Hudební tipy, seznam Přehrát později a historie.
+            • Podnabídka karty otevírá RADIO, žebříčky, hledání, Knihovnu a správu ZMRD|HAUS.
+
+            [B][COLOR orange][  UPDATE 25.70.09  ][/COLOR][/B]
+            • MAX BANDWIDTH nabízí 0–100 Mb/s po 5 Mb/s. Nula zůstává neomezená.
+            • Jednotky SEKUND a MBPS v dialogu streamu jsou oranžové, čísla zelená.
+            • Obě spodní akce mají jednotný modrý styl a upravené mezery v popiscích.
+
+            [B][COLOR orange][  UPDATE 25.70.08  ][/COLOR][/B]
+            • Dialog streamu používá kratší popisek MINIMÁLNÍ PODOBNOST NÁZVU a stavy ON/OFF pro všechny tři volby predikce.
+            • Dole jsou dvě široká, barevně odlišená tlačítka. Vlevo nabídka PLAY.ER, vpravo nastavení.
+
+            [B][COLOR orange][  UPDATE 25.70.07  ][/COLOR][/B]
+            • Čas pro přeskočení titulků v dialogu streamu výslovně uvádí sekundy.
+
+            [B][COLOR orange][  UPDATE 25.70.06  ][/COLOR][/B]
+            • Tři volby predikce jsou nad oddělovačem pod sebou. Posuvník podobnosti je přímo pod počtem epizod.
+            • Přepínače mají popisky POVOLIT PREDIKCI NÁZVŮ a POVOLIT MANUÁLNÍ VÝBĚR.
+
+            [B][COLOR orange][  UPDATE 25.70.05  ][/COLOR][/B]
+            • Dialog streamu zpřístupní preferovanou kvalitu v režimu AUTO, toleranci při AUTO DOWN-STREAM a časování i LIST SKIP při zapnutém SKIP CREDITS.
+            • Zapnutá predikce zpřístupní posuvník podobnosti a ukončení playlistu při neshodě. Manuální výběr vyžaduje obě nastavení.
+            • Při vypnutí nadřazené volby zůstávají uložené hodnoty zachované.
+
+            [B][COLOR orange][  UPDATE 25.70.04  ][/COLOR][/B]
+            • AF3: aktualizováno aktivní rozložení, widgety a pohledy podle ověřeného profilu.
+            • Zvětšený dialog ovládání streamu má dole přepínače PREDIKCE NÁZVŮ a MANUÁLNÍ VÝBĚR.
+            • Minimální podobnost názvu lze nastavit v dialogu i v nastavení na 30–95 % po 5 procentních bodech.
+
+            [B][COLOR orange][  UPDATE 25.70.03  ][/COLOR][/B]
+            • STARTER řadí dialogy před ostatní akce v nastavení i v dialogu AF3.
+            • Krátké prefixy DIALOG, THEME, TELEGRAM, HELP a další usnadňují výběr.
+
+            [B][COLOR orange][  UPDATE 25.70.02  ][/COLOR][/B]
+            • STARTER sdružuje dialogy, Telegram, preset AF3, připojení účtů a nástroje.
+            • Dialog STARTER ve stylu AF3 zobrazuje názvy akcí. Přesné příkazy jsou na prvním řádku nápovědy v nastavení.
+            • Dosavadní položky nastavení a kontextových nabídek zůstávají dostupné.
+
+            [B][COLOR orange][  UPDATE 25.70.01  ][/COLOR][/B]
+            • Kodi 22 Piers: preset obnoví cache zástupců a sestaví pohledy před načtením Arctic Fuse 3.
+            • Preset zachovává volby nové informační linky.
+            • Vlastní soubory z userdata/DATA--PLAY/AF3-THEME se použijí po potvrzení v nastavení.
+
+            [B][COLOR orange][  2026-11-27 — vydání : HELPER 25.60.98  ][/COLOR][/B]
+            • IN-PROGRESS : FILMY řadí rozkoukané filmy podle poslední uložené pozice na Traktu.
+            • Filmové karty předávají průběh do AF3 a šablony Timeline přebírají pořadí z PLAY.ER.
+
+            [B][COLOR orange][  2026-11-27 — vydání : HELPER 25.60.97  ][/COLOR][/B]
+            • IN-PROGRESS : SERIÁLY spojuje rozkoukané a další epizody v jedné nabídce.
+            • Seriály se řadí podle poslední aktivity, sezóny zobrazují průběh jednotlivých epizod.
+            • Šablony AF3 používají jediný seriálový widget IN-PROGRESS.
+
+            [B][COLOR orange][  2026-11-27 — vydání : HELPER 25.60.96  ][/COLOR][/B]
+            • SKIP CREDITS používá náhradní tlačítko zavření jen v rozložení, kde chybí standardní tlačítko.
+
+            [B][COLOR orange][  2026-11-27 — vydání : HELPER 25.60.95  ][/COLOR][/B]
+            • TELEGRAM NOTIFY používá společnou šablonu kontextu. PLAY.ER MENU a AUTOLIST si zachovávají barvy textu.
+            • Při otevření dialogu Telegramu dostane focus dostupné tlačítko a po načtení seznam.
+
+            [B][COLOR orange][  2026-11-27 — vydání : HELPER 25.60.94  ][/COLOR][/B]
+            • Karty VYDÁNO a NALEZENO používají široký záběr epizody nebo pozadí seriálu.
+
+            [B][COLOR orange][  2026-11-27 — vydání : HELPER 25.60.93  ][/COLOR][/B]
+            • Ověřeny čtyři varianty Telegramu: VYDÁNO, NALEZENO, REPORT a BACKUP.
+            • REPORT a BACKUP mají obrázek nad textem a záloha zachovává ZIP ke stažení. NALEZENO má větší odstup před zdroji.
+
+            [B][COLOR orange][  2026-11-27 — vydání : HELPER 25.60.92  ][/COLOR][/B]
+            • REPORT a BACKUP zobrazují TELE-ACC.webp nad textem. ZIP zůstává ke stažení pod kartou.
+            • Upraven popisek [ PLAY  >  KODI ] a odstraněn horní nápis TEST z ukázek REPORT a BACKUP.
+
+            [B][COLOR orange][  2026-11-27 — vydání : HELPER 25.60.91  ][/COLOR][/B]
+            • Nový vzhled karet Telegramu pro VYDÁNO, NALEZENO, reporty a ZIP zálohy. Nadpis je vycentrovaný a oddělovače jsou nativní.
+            • Testovací karta NALEZENO má větší odstup před zdroji, nové pořadí tlačítek a zapamatovaný přehrávač.
+
+            [B][COLOR orange][  2026-11-27 — vydání : HELPER 25.60.90  ][/COLOR][/B]
+            • Karta Telegramu řadí výběr přehrávače nad PLAY, sdílení, informace a vyhledání obsahu v Kodi.
+            • Karty, reporty a zálohy Telegramu používají nativní oddělovače, vycentrovaný nadpis a nové rozestupy textu.
+            • Klasická karta VYDÁNO má při náhradním odeslání oddělovače o pomlčku kratší.
+
+            [B][COLOR orange][  2026-11-27 — vydání : HELPER 25.60.89  ][/COLOR][/B]
+            • Testovací karta má samostatný název seriálu a řádek epizody se středovou tečkou.
+            • Přepínač [ SELECT PLAYER :: KODI-01 ] a karty bez patičky SENT FROM YOUR PLAY.ER.
+
+            [B][COLOR orange][  2026-11-26 — vydání : HELPER 25.60.88  ][/COLOR][/B]
+            • Telegram si zapamatuje zvolený přehrávač pod PLAYER : KODI-01.
+            • HLEDAT KODI otevře seznam epizod příslušné sezóny.
+            • Na kartě je SDÍLET DÁLE před SDÍLET URL.
+
+            [B][COLOR orange][  2026-11-26 — vydání : HELPER 25.60.87  ][/COLOR][/B]
+            • Testovací karta Telegramu spouští hledání a přehrání epizody na místním Kodi i nastavených cílech 1–3.
+            • Příjem kliknutí pokračuje při odmítnutí registrace příkazů Telegramu.
+
+            [B][COLOR orange][  2026-11-26 — vydání : HELPER 25.60.86  ][/COLOR][/B]
+            • Kodi akce Telegramu používají TMDb Helper bridge s ID seriálu, sezónou a epizodou.
+            • Telegram odkazuje přímo na epizodu v Moviebase, informace na TMDb a veřejné video Přehraj.to.
+
+            [B][COLOR orange][  2026-11-26 — vydání : HELPER 25.60.85  ][/COLOR][/B]
+            • Telegram může vyhledat a přehrát epizodu na třech nastavitelných Kodi přes HTTP JSON-RPC.
+
+            [B][COLOR orange][  2026-11-26 — vydání : HELPER 25.60.84  ][/COLOR][/B]
+            • PŘEHRÁT a VYHLEDAT v Telegramu používají místní Kodi JSON-RPC místo odkazu Yatse.
+            • Příjem kliknutí startuje i bez načteného watchlistu a mimo kontrolu zdrojů probíhá po třech sekundách.
+
+            [B][COLOR orange][  2026-11-26 — vydání : HELPER 25.60.83  ][/COLOR][/B]
+            • Hlavní menu výchozím nastavením skrývá MANAGER, REGISTRACE, PROVIDERS, SPEEDTEST, LAUNCHER a FINDTAG.
+            • Telegram pro nalezené video nabízí přímý Android App Link Přehraj.to.
+
+            [B][COLOR orange][  2026-11-26 — vydání : HELPER 25.60.82  ][/COLOR][/B]
+            • Telegram sjednocuje karty epizod a přehledy s reporty, přidává sdílení a klikací test.
+            • Dialog Telegram nabízí odeslání reportu a zálohy s potvrzením, správu cest a bezpečné testy.
+
+            [B][COLOR orange][  2026-11-26 — vydání : HELPER 25.60.80  ][/COLOR][/B]
+            • AF3-THEME : výchozí šablona ze SOUTH-FORK včetně hubů, rozložení, pohledů, Spotlightu a Multisearch.
+            • AF3-WIDGET : pořadí, texty a limity podle šablony, včetně nové skupiny TUBE.ER.
+
+            [B][COLOR orange][  2026-11-26 — vydání : HELPER 25.60.79  ][/COLOR][/B]
+            • AF3 : čitelné názvy v editoru, limity podle stylu a karta DALŠÍ ve výchozích widgetech.
+
+            [B][COLOR orange][  2026-11-26 — vydání : HELPER 25.60.78  ][/COLOR][/B]
+            • AF3-WIDGET : zkrácený preset pro PLAY.ER, FILMY a SERIÁL s 20 řádky.
+
+            [B][COLOR orange][  2026-11-26 — vydání : HELPER 25.60.77  ][/COLOR][/B]
+            • AF3 : sjednocené názvy Multisearch a zdroj TUBE.ER VIDEO.
+
+            [B][COLOR orange][  2026-11-26 — vydání : HELPER 25.60.76  ][/COLOR][/B]
+            • AF3 : souhrnné vydání pro aktualizaci nabídky, presetu widgetů a Multisearch.
+
+            [B][COLOR orange][  2026-11-26 — vydání : HELPER 25.60.75  ][/COLOR][/B]
+            • MANAGER : viditelnost v menu je nezávislá na přehrávání. Evidence MANAGERu se mění jeho vlastními akcemi.
+
+            [B][COLOR orange][  2026-11-26 — vydání : HELPER 25.60.74  ][/COLOR][/B]
+            • AF3-WIDGET : sjednocené názvy a volby viditelnosti, názvu i pozice v hlavním menu.
+            • HLAVNÍ MENU : další položky včetně všech nabídek Stremio jsou výchozí viditelné.
+
+            [B][COLOR orange][  2026-11-26 — vydání : HELPER 25.60.73  ][/COLOR][/B]
+            • AF3 : čitelné názvy tří zdrojů v Multisearch a oprava dříve uložených popisků.
+
+            [B][COLOR orange][  2026-11-26 — vydání : HELPER 25.60.72  ][/COLOR][/B]
+            • AF3-WIDGET : popisky podle cílů PLAY.ER a všech 27 řádků v základním presetu.
+
+            [B][COLOR orange][  2026-11-26 — vydání : HELPER 25.60.71  ][/COLOR][/B]
+            • TMDb : historie hledání v kontextu položek HLEDAT FILM a HLEDAT SERIÁL.
+
+            [B][COLOR orange][  2026-11-26 — vydání : HELPER 25.60.70  ][/COLOR][/B]
+            • AF3-THEME : přidání hledání filmů, seriálů a našeptávače do vyhledávání skinu.
+
+            [B][COLOR orange][  2026-11-26 — vydání : HELPER 25.60.69  ][/COLOR][/B]
+            • AF3-THEME : přepínač karty DALŠÍ a návod k limitům widgetů v presetu PLAY.ER.
+
+            [B][COLOR orange][  2026-11-26 — vydání : HELPER 25.60.68  ][/COLOR][/B]
+            • AF3 : karta DALŠÍ s ikonou otevírá celý výpis z widgetu.
+
+            [B][COLOR orange][  2026-11-26 — vydání : HELPER 25.60.67  ][/COLOR][/B]
+            • AF3 : tlačítko pro použití presetu, zálohu šesti uzlů a přestavbu zástupců.
+
+            [B][COLOR orange][  2026-11-26 — vydání : HELPER 25.60.66  ][/COLOR][/B]
+            • AF3 : přímý preset Home, Filmy a Seriály s žánrovými podmenu a hledáním přes PLAY.ER.
+            • WIDGETY : limity po řádcích, lehčí výpisy TMDB a Trakt a náhradní snímek při výpadku.
+            • TMDB : uložené filtry Discover a filmové kolekce.
+
+            [B][COLOR orange][  2026-11-26 — vydání : SPLIT 25.60.63  ][/COLOR][/B]
+            • TRAKT.TV : průběh sledování v IN-PROGRESS se zobrazuje ve formátu [10%].
+
+            [B][COLOR orange][  2026-11-26 — vydání : SPLIT 25.60.62  ][/COLOR][/B]
+            • TRAKT.TV : oprava pádu výpisu IN-PROGRESS při výpočtu pozice z českých metadat TMDB.
+
+            [B][COLOR orange][  2026-11-26 — vydání : SPLIT 25.60.61  ][/COLOR][/B]
+            • AF3 : složka databází widgetů se přejmenovala z WIDGETS na AF3-SQLITE.
+
+            [B][COLOR orange][  2026-11-26 — vydání : SPLIT 25.60.60  ][/COLOR][/B]
+            • DATA : databáze widgetů CATALOG-WIDGETS.db a TRAKT-WIDGETS.db se přesouvají do DATA--PLAY/WIDGETS.
+            • DATA : známé soubory účtů, Play.Mail, identita zařízení a kopie nastavení se přesouvají do podsložek DATA--PLAY.
+
+            [B][COLOR orange][  2026-11-26 — vydání : SPLIT 25.60.59  ][/COLOR][/B]
+            • KONTEXT : Sledovat později, Přidat Traktlist a Přidat Watchlist v katalozích TMDB, ČSFD, Trakt a Stremio.
+            • SEZNAMY : odebrání položek z osobních seznamů a oblíbených Traktu, konkrétního přehrání z historie a filmu ze seznamu TMDB.
+            • AF3-WIDGET : lehké výpisy TMDB, Watch Later a Playback s místní cache. Indikátory Traktu respektují data karty a obnovu po změně.
+
+            [B][COLOR orange][  2026-11-26 — vydání : SPLIT 25.60.58  ][/COLOR][/B]
+            • IN-PROGRESS : všechny sezóny a epizody seriálu. Zhlédnutí a rozkoukanost se zobrazují v indikátorech AF3.
+            • AF3-WIDGET : rychlé katalogy Stremio a lehké výpisy TRAKT.TV, česká metadata z TMDb na pozadí.
+            • NASTAVENÍ : sjednocené označení AF3-WIDGET. TELEGRAM : české nebo anglické popisky podle jazyka Kodi.
+
+            [B][COLOR orange][  2026-11-26 — vydání : SPLIT 25.60.57  ][/COLOR][/B]
+            • AF3-WIDGET : PLAY-MOVIE, PLAY-SHOW, WATCH-MOVIE a WATCH-SHOW používají místní snímky doporučení.
+            • AF3-WIDGET : rychlé výpisy AI-TODAY, CONTINUE!, BROADCAST a WATCHING.
+            • Karty zachovávají grafiku a metadata. Opakované načtení omezuje dotazy a zápisy do sdílené databáze.
+
+            [B][COLOR orange][  2026-11-26 — vydání : SPLIT 25.60.56  ][/COLOR][/B]
+            • TRAKT.TV : IN-PROGRESS seriálů se zobrazuje po složkách, uvnitř jsou rozkoukané epizody s postupem.
+            • TRAKT.TV : další epizody ke sledování a doporučení filmů a seriálů podle zhlédnutých.
+            • AF3-WIDGET : místní cache, omezení souběžných volání API, nastavení počtu karet a aktualizace po scrobblu.
+            • WIDGETY : grafika a metadata pro různé pohledy Arctic Fuse 3.
+
+            [B][COLOR orange][  2026-11-26 — vydání : SPLIT 25.60.55  ][/COLOR][/B]
+            • AUTOLIST : kontext filmů a seriálů ukazuje zelené ZAPNUTO a červené VYPNUTO.
+            • KONTEXT : pod SLEDOVAT POZDĚJI je PŘIDAT TRAKTLIST a pod ním oranžové PLAY.ER MENU. Úvodní tečka zůstává.
+
+            [B][COLOR orange][  2026-11-25 — vydání : SPLIT 25.60.54  ][/COLOR][/B]
+            • AUTOLIST : v katalogu ručně vyberete první zdroj epizody i při zapnutém automatickém pokračování.
+            • PREDICTION : společná fronta s TMDBH, filtry CONTINUE, PRE-EMPTIVE a SKIP CREDITS včetně přechodu sezón.
+            • Zdroje využívají PRE-EMPTIVE cache. Úplná metadata se doplňují po výběru streamu.
+
+            [B][COLOR orange][  2026-11-23  ][/COLOR][/B]
+            • TELEGRAM sdružuje konfiguraci bota, sledování seriálů a zálohy.
+            • Dva styly doručení, karty epizod s filtrovanými zdroji a volitelné menu bota.
+            • Telegram panel pro rychlé nastavení, stav sledování a místní náhled a odeslání testovací karty.
+            • Vyhledání zdrojů a volitelné přehrávání z tlačítek Telegramu.
+
+            [B][COLOR orange][  2026-11-22 — vydání : KODI .7  ][/COLOR][/B]
+            • Update verze z 25.60.51 na 25.60.52.
+            • NOTIFY ! : nové pořadí voleb a sjednocené popisky nastavení.
+
+            [B][COLOR orange][  2026-11-22 — vydání : KODI .7  ][/COLOR][/B]
+            • Update verze z 25.60.50 na 25.60.51.
+            • Kategorie přejmenována na NOTIFY. Podřízené volby se zobrazují po zapnutí sledování; přepínač a zdroj Watchlistu zůstávají vždy dostupné.
+
+            [B][COLOR orange][  2026-11-22 — vydání : KODI .7  ][/COLOR][/B]
+            • Update verze z 25.60.49 na 25.60.50.
+            • UPOZORNĚNÍ : přepínač POVOLIT SLEDOVÁNÍ EPIZOD je první položka nastavení.
+
+            [B][COLOR orange][  2026-11-22 — vydání : KODI .7  ][/COLOR][/B]
+            • Update verze z 25.60.48 na 25.60.49.
+            • UPOZORNĚNÍ : sjednoceno nastavení se stylem PROVIDERS. Telegram RELEASE NOTIFY má plakát, oddělovače, názvy verzálkami a klikací odkazy na TMDb, Yatse a veřejný výsledek na serveru.
+
+            [B][COLOR orange][  2026-11-22 — vydání : KODI .7  ][/COLOR][/B]
+            • Update verze z 25.60.47 na 25.60.48.
+            • EPISODE WATCH : opraveny názvy a nápovědy v CZ/EN, zprávy o vydání a nálezu posílají plakát seriálu jako fotografii Telegramu.
+
+            [B][COLOR orange][  2026-11-22 — vydání : CODERABBIT  ][/COLOR][/B]
+            • Update verze z 25.60.46 na 25.60.47.
+            • EPISODE WATCH : samostatná volitelná kontrola vydání a orientační dostupnosti podle názvů souborů; výchozí stav vypnuto.
+            • Tři režimy oznámení Kodi/Telegram, interval 12 h a hledání nejvýše týden, nastavitelné rozpočty.
+            • Společný výběr Watchlistu Trakt.tv / TMDb také pro původní oznámení; výchozí Trakt.tv.
+
+            [B][COLOR orange][  2026-11-22 — vydání : CODERABBIT  ][/COLOR][/B]
+            • Update verze z 25.60.45 na 25.60.46.
+            • SKIP CREDITS : opravená barva popisku pro AF3 a obnovené dva řádky „1x04 · SERIÁL“ a název epizody.
+
+            [B][COLOR orange][  2026-11-22 — vydání : CODERABBIT  ][/COLOR][/B]
+            • Update verze z 25.60.44 na 25.60.45.
+            • PLAYBACK : nativní callback přehrávače oddělen od runtime doplňku pro čisté ukončení Python interpretu.
+            • Zachováno předávání událostí přehrávání, Trakt scrobble, historie, titulky i návaznost epizod.
+
+            [B][COLOR orange][  2026-11-22 — vydání : CODERABBIT  ][/COLOR][/B]
+            • Update verze z 25.60.43 na 25.60.44.
+            • PREHRAJ.TO : potvrzené již započítané zhlédnutí se nehlásí jako chyba. Ostatní HTTP 403 se dál logují.
+
+            [B][COLOR orange][  2026-11-22 — lokální vydání : CODERABBIT  ][/COLOR][/B]
+            • Update verze z 25.60.42 na 25.60.43.
+            • PLAYBACK : spouštění z nabídky SLEDOVANÉ Prehraj.to se výchozím nastavením nezapisuje do PLAY-BACK.
+            • SLEDOVANÉ má samostatný přepínač. Nastavení HISTORIE Prehraj.to se vyhodnocuje nezávisle.
+
+            [B][COLOR orange][  2026-11-22 — lokální vydání : CODERABBIT  ][/COLOR][/B]
+            • Update verze z 25.60.41 na 25.60.42.
+            • PLAYBACK : přidán přepínač pro zápis přehrání z nabídky HISTORIE Prehraj.to. Výchozí stav je vypnuto.
+            • Zápis z ostatních nabídek PLAY.ER a přes TMDb Helper pokračuje podle dosavadních pravidel.
+
+            [B][COLOR orange][  2026-11-22 — lokální vydání : CODERABBIT  ][/COLOR][/B]
+            • Update verze z 25.60.40 na 25.60.41.
+            • PREDICTION : porovnává původní názvy zdrojů a zachovává referenci i při pokračování z historie.
+            • 'CONTINUE', 'SKIP CREDITS' a PRE-EMPTIVE : ověřují návaznost epizod, respektují limit a zachovávají metadata i grafiku.
+            • WATCH/LATER QUICK PLAY : při výběru zdroje pro film i seriál respektuje globální filtry.
+            • Opraven neplatný komentář v XML mapě kláves.
+
+            [B][COLOR orange][  2026-11-17 — server : 192.168.200.7  ][/COLOR][/B]
+            • Update verze z 25.60.34 na 25.60.35.
+            • TELEGRAM : k pěti složkám přidáno pět samostatných souborů s výběrem přímo v nastavení.
+            • TELEGRAM : první soubor má výchozí settings.xml doplňku TMDb Helper; původní složky zachovány.
+            • TELEGRAM : ZIP podporuje kombinaci složek a souborů, rozlišuje shodné názvy; nové české a anglické popisky.
+
+            [B][COLOR orange][  2026-11-17 — server : 192.168.200.7  ][/COLOR][/B]
+            • Update verze z 25.60.33 na 25.60.34.
+            • TELEGRAM : zálohování opět pouze složek, odstraněna podpora samostatných souborů.
+            • TELEGRAM : výchozí cesta zálohy č. 3 vrácena na prázdnou hodnotu.
+
+            [B][COLOR orange][  2026-11-17 — server : 192.168.200.7  ][/COLOR][/B]
+            • Update verze z 25.60.32 na 25.60.33.
+            • TMDBHELP : NASTAVIT TMDBHELPER nastaví only_resolve_strm=true a výchozí SOURCES-PREDICTION player pro filmy i epizody; se zálohou a ověřením.
+            • TMDBHELP : NASTAVIT TMDB HLEDÁNÍ zachová omezení dummy na knihovní STRM soubory.
+            • TELEGRAM : výchozí ZÁLOHA č. 3 je settings.xml TMDb Helperu; ZIP záloha podporuje také jednotlivé lokální soubory.
+
+            [B][COLOR orange][  2026-11-17 — server : 192.168.200.7  ][/COLOR][/B]
+            • Update verze z 25.60.31 na 25.60.32.
+            • INTELLIGENCE : výchozí OPENROUTER MODEL je google/gemma-4-31b-it:free; MODEL ID zůstává prázdné, vlastní uložená ID mají přednost.
+            • Ověřeny bezplatné předvolby GEMINI a OPENROUTER; výchozí GEMINI beze změny.
+            • AI-TODAY : opraven koncový oddělovač cesty prázdného adresáře pro obnovení widgetů Arctic Fuse 3.
+
+            [B][COLOR orange][  2026-11-17 — server : 192.168.200.7  ][/COLOR][/B]
+            • Update verze z 25.60.30 na 25.60.31.
+            • INTELLIGENCE : nové GEMINI : MODEL ID a OPENROUTER : MODEL, stejné ovládání obou providerů.
+            • MODEL vybírá předvolbu; vyplněné MODEL ID má u obou providerů přednost, prázdné pole použije předvolbu. Výchozí textová pole jsou prázdná, dosavadní uložená vlastní ID zachována.
+            • OPENROUTER : ověřené bezplatné předvolby Free Router, Gemma 4 a Nemotron 3.5; žádné načítání katalogu při otevření menu.
+            • Cache odpovědí rozlišuje skutečně vybraný model a vlastní ID; zachovány fallbacky, limity API, formátování lokalizací i metadata přehrávání.
+
+            [B][COLOR orange][  2026-11-17 — server : 192.168.200.7  ][/COLOR][/B]
+            • Update verze z 25.60.29 na 25.60.30.
+            • INTELLIGENCE : AI ZDROJ [1]/[2] nově nabízí TRAKT.TV : ZHLÉDNUTÉ, IN-PROGRESS a MOJE HODNOCENÍ [ 7–10 ].
+            • Kontext používá cache PLAY.ER podle účtu; MySQL doplňuje lokální zrcadlo v základní SQLite pro případ nedostupnosti serveru.
+            • AI-TODAY : Spotlight čte hotový seznam bez síťového získávání kontextu; obnova i migrace starší cache běží na pozadí.
+            • Denní výběr zachovává filmy i seriály včetně změny počtu položek; při neúspěšné obnově zůstává předchozí seznam.
+            • Původní formátování lokalizací, výchozí nastavení zdrojů a metadata přehrávání pro Yatse/Chorus zachovány.
+
+            [B][COLOR orange][  2026-11-17 — server : 192.168.200.7  ][/COLOR][/B]
+            • Update verze z 25.60.28 na 25.60.29.
+            • PREDICTION : po přirozeném konci otevře výsledky odmítnuté následující epizody a využije připravenou PRE-EMPTIVE cache.
+            • Čekání na zavření modálního dialogu, kontrola načteného cíle a omezené opakování; Stop, nové přehrávání nebo vypnutí volby nabídku zruší.
+            • Metadata epizod pro Yatse/Chorus, filtry, limit playlistu, časování 'SKIP CREDITS' a TMDb Helper : playery zachovány.
+
+            [B][COLOR orange][  2026-11-17 — server : 10.20.30.9  ][/COLOR][/B]
+            • Update verze z 25.60.27 na 25.60.28.
+            • Texty ve STREAM DASHBOARD: PREDICTION : ACTIVATED, UKONČIT PŘI NESHODĚ a RUČNÍ VÝBĚR PO UKONČENÍ.
+
+            [B][COLOR orange][  2026-11-17 — server : 10.20.30.9  ][/COLOR][/B]
+            • Update verze z 25.60.26 na 25.60.27.
+            • PREDICTION : AKTIVOVAT, UKONČIT PŘI NESHODĚ a RUČNÍ VÝBĚR PO UKONČENÍ přímo ve STREAM DASHBOARD pod 'SKIP CREDITS'.
+            • Přepínače používají stávající nastavení; upravena navigace ovladačem, časování a metadata zachovány.
+
+            [B][COLOR orange][  2026-11-16 — server : 10.20.30.9  ][/COLOR][/B]
+            • Update verze z 25.60.25 na 25.60.26.
+            • 'SKIP CREDITS': grafika dialogu Arctic Fuse 3 se vykresluje nezávisle na aktuální položce seznamu; zachovány rozměry, časování a metadata.
+
+            [B][COLOR orange][  2026-11-16 — server : 10.20.30.9  ][/COLOR][/B]
+            • Update verze z 25.60.24 na 25.60.25.
+            • 'SKIP CREDITS' : okamžitá kontrola po přetočení, aby skok těsně ke konci neminul dialog mezi periodickými kontrolami.
+            • Lokální kontrola po přetočení funguje i bez Trakt scrobblingu; diagnostika výsledku a důvodu SKIP CREDITS v kodi.log.
+
+            [B][COLOR orange][  2026-11-16 — server : 10.20.30.9  ][/COLOR][/B]
+            • Update verze z 25.60.23 na 25.60.24.
+            • PREDICTION : sjednocené názvy, popisek a přepínatelné notifikace s původním názvem vybraného souboru; výstup do kodi.log.
+            • PREDICTION : volitelné ukončení automatického výběru při neshodě, bez přerušení poslední vyhovující epizody.
+            • PREDICTION : volitelná ruční nabídka zdrojů následující epizody po přirozeném konci; ochrana při Stop, chybě a změně přehrávání.
+            • TMDb Helper : player [TMDBH]--SOURCES-PREDICTION.json; zachovány stávající playery a konfigurace serveru.
+
+            [B][COLOR orange][  2026-11-14 — server : 192.168.200.100  ][/COLOR][/B]
+            • Update verze z 25.60.22 na 25.60.23.
+            • Doplněn TMDBHelper player PLAY-ER--AUTO-PREDICTION.json, předávající TMDB identitu do stávajícího endpointu s čekáním na zavření dialogu v Arctic Fuse 3.
+            • Player je součástí instalátoru PLAY.ER. První zdroj zůstává ruční volbou, AUTO-PREDICTION se podle nastavení používá pro další epizody CONTINUE / SKIP CREDITS. Nastavení CZ/EN a filtrů zachováno.
+
+            [B][COLOR orange][  2026-11-14 — server : 192.168.200.100  ][/COLOR][/B]
+            • Update verze z 25.60.21 na 25.60.22.
+            • AUTO-PREDICTION : podporována i vydání, která mají označení uploadera, jazyka nebo kvality výhradně před číslem epizody. Zachována priorita celého původního názvu a bezpečný návrat k běžnému výběru.
+
+            [B][COLOR orange][  2026-11-14 — server : 192.168.200.100  ][/COLOR][/B]
+            • Update verze z 25.60.20 na 25.60.21.
+            • AUTO-PREDICTION : pro podobnost vydání se zohledňuje celý původní název souboru včetně označení uploadera a jazyka před číslem epizody; popisky skinu se nepoužívají. Stávající filtry a bezpečný návrat zůstávají zachované.
+
+            [B][COLOR orange][  2026-11-13 — server : 192.168.200.100  ][/COLOR][/B]
+            • Update verze z 25.60.10 na 25.60.20.
+            • FILTER : AUTO-PREDICTION preferuje pro další automatické epizody vydání podle první volby; zachovává stávající filtry a původní výběr při slabé shodě.
+            • Vlastní nastavení aktivace, podobnosti názvu a tolerance velikosti. Zachovány opravy metadat pro Yatse/Chorus a návaznost 'CONTINUE' / 'SKIP CREDITS'.
+
+            [B][COLOR orange][  2026-11-13 — server : 192.168.200.100  ][/COLOR][/B]
+            • Update verze z 25.60.00 na 25.60.10.
+            • Opraveno rozlišování epizod pro 'SKIP CREDITS' v 'CONTINUE' playlistu; další epizody se stejným cache ID již nesdílejí trigger nabídky.
+            • TMDb Helper : doplněna upozornění při chybějícím TMDB ID a timeoutu modálního dialogu a záložní inicializace addonu.
+        </news>
+
+
+        <disclaimer lang="cs_cz">••• SOUTH-FORK NETWORK [ KODI 22 PIERS ] •••</disclaimer>
+        <disclaimer lang="en_gb">••• SOUTH-FORK NETWORK [ KODI 22 PIERS ] •••</disclaimer>
+
+
+        <!-- AF3 WIDGET - KODI CRASH -->
+
+        <!-- <reuselanguageinvoker>true</reuselanguageinvoker> -->
+
+
+        <license>GPL-3.0</license>
+        <platform>all</platform>
+        <language>cs_cz</language>
+
+        <author>Mau!X ER</author>
+        <email>griperstone@gmail.com</email>
+        <website>https://xbmc.south-fork.uk/repo</website>
+        <source>https://gitea.south-fork.uk/mauix/plugin.video.play_er</source>
+
+
+        <assets>
+            <icon>resources/ADDON--PLAY-ER.webp</icon>
+            <banner>resources/banner.webp</banner>
+            <fanart>resources/fanart.webp</fanart>
+            <clearlogo>resources/clearlogo.webp</clearlogo>
+
+            <!-- <screenshot>resources/screenshots/SCREENSHOT-01.jpg</screenshot> -->
+            <!-- <screenshot>resources/screenshots/SCREENSHOT-02.jpg</screenshot> -->
+            <!-- <screenshot>resources/screenshots/SCREENSHOT-03.jpg</screenshot> -->
+            <!-- <screenshot>resources/screenshots/SCREENSHOT-04.jpg</screenshot> -->
+            <!-- <screenshot>resources/screenshots/SCREENSHOT-05.jpg</screenshot> -->
+            <!-- <screenshot>resources/screenshots/SCREENSHOT-06.jpg</screenshot> -->
+            <!-- <screenshot>resources/screenshots/SCREENSHOT-07.jpg</screenshot> -->
+            <!-- <screenshot>resources/screenshots/SCREENSHOT-08.jpg</screenshot> -->
+            <!-- <screenshot>resources/screenshots/SCREENSHOT-09.jpg</screenshot> -->
+            <!-- <screenshot>resources/screenshots/SCREENSHOT-10.jpg</screenshot> -->
+        </assets>
+    </extension>
+</addon>

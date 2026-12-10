@@ -1,0 +1,62 @@
+[
+    {
+        "label": "[B][COLOR limegreen]► [/COLOR][/B][COLOR red]IN-PROGRESS[/COLOR] : SERIÁLY",
+        "path": "plugin://plugin.video.play_er/?action=trakt_in_progress&category=episodes&is_widget=true&widget_limit=10&widget_more=true",
+        "icon": "special://home/media/PLAY-THEME/icons-bw/PLAY-ER---TRANSPARENT-VIDEO.webp",
+        "target": "videos",
+        "widget_style": "Timeline",
+        "widget_limit": "11"
+    },
+    {
+        "label": "[B][COLOR orange]► [/COLOR][/B][COLOR orange]PLAY-BACK[/COLOR] : SERIÁLY",
+        "path": "plugin://plugin.video.play_er/?action=list_recommendations_from_history_series&name=list_recommendations_from_history_series_quick_play&is_widget=true&widget_limit=19&widget_more=true",
+        "icon": "special://home/media/PLAY-THEME/icons-bw/PLAY-ER---TRANSPARENT-VIDEO.webp",
+        "target": "videos",
+        "widget_style": "Poster",
+        "widget_limit": "20"
+    },
+    {
+        "label": "[B][COLOR orange]► [/COLOR][/B][COLOR orange]WATCH-LATER[/COLOR] : SERIÁLY",
+        "path": "plugin://plugin.video.play_er/?action=list_recommendations_from_watch_later_series&name=list_recommendations_from_watch_later_series_quick_play&is_widget=true&widget_limit=19&widget_more=true",
+        "icon": "special://home/media/PLAY-THEME/icons-bw/PLAY-ER---TRANSPARENT-VIDEO.webp",
+        "target": "videos",
+        "widget_style": "Poster",
+        "widget_limit": "20"
+    },
+    {
+        "label": "[B][COLOR orange]► [/COLOR][/B][COLOR orange]WATCH-LATER[/COLOR] : CHCI VIDĚT",
+        "path": "plugin://plugin.video.play_er/?action=list_watch_later&is_widget=true&widget_limit=14&widget_more=true",
+        "icon": "special://home/media/PLAY-THEME/icons-bw/PLAY-ER---TRANSPARENT-VIDEO.webp",
+        "target": "videos",
+        "widget_style": "Landscape",
+        "widget_limit": "15",
+        "widget_sortby": "default"
+    },
+    {
+        "label": "[B][COLOR orange]► [/COLOR][/B][COLOR red]TRAKT[/COLOR] : TRAKTLIST",
+        "path": "plugin://plugin.video.play_er/?action=trakt_watchlist&category=shows&is_widget=true&widget_limit=14&widget_more=true",
+        "icon": "special://home/media/PLAY-THEME/icons-bw/PLAY-ER---TRANSPARENT-VIDEO.webp",
+        "target": "videos",
+        "widget_style": "Shelf",
+        "widget_limit": "15"
+    },
+    {
+        "label": "[B][COLOR orange]► [/COLOR][/B][COLOR orange]PLAY-BACK[/COLOR] : HISTORIE",
+        "icon": "",
+        "path": "plugin://plugin.video.play_er/?action=playback_history&is_widget=true&widget_limit=14&widget_more=true",
+        "target": "videos",
+        "widget_style": "Shelf",
+        "widget_limit": "15",
+        "widget_sortby": "default"
+    },
+    {
+        "label": "[B][COLOR orange]► [/COLOR][/B][COLOR orange]PLAY.ER[/COLOR] : CONTINUE !",
+        "icon": "",
+        "path": "plugin://plugin.video.play_er/?action=continue_trigger_main&is_widget=true&widget_limit=19&widget_more=true",
+        "target": "videos",
+        "widget_style": "Poster",
+        "widget_limit": "20",
+        "widget_sortby": "userpreference",
+        "disabled": "True"
+    }
+]

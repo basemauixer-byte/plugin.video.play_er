@@ -1,0 +1,116 @@
+[
+    {
+        "label": "SCIENCE FICTION",
+        "path": "plugin://plugin.video.play_er/?action=listing_genre&type=movie&id=878&page=1",
+        "icon": "special://skin/extras/icons/genre.png",
+        "target": "videos"
+    },
+    {
+        "label": "FANTASTICKÉ",
+        "path": "plugin://plugin.video.play_er/?action=listing_genre&type=movie&id=14&page=1",
+        "icon": "special://skin/extras/icons/genre.png",
+        "target": "videos"
+    },
+    {
+        "label": "THRILLER",
+        "path": "plugin://plugin.video.play_er/?action=listing_genre&type=movie&id=53&page=1",
+        "icon": "special://skin/extras/icons/genre.png",
+        "target": "videos"
+    },
+    {
+        "label": "MYSTERIÓZNÍ",
+        "path": "plugin://plugin.video.play_er/?action=listing_genre&type=movie&id=9648&page=1",
+        "icon": "special://skin/extras/icons/genre.png",
+        "target": "videos"
+    },
+    {
+        "label": "HOROR",
+        "path": "plugin://plugin.video.play_er/?action=listing_genre&type=movie&id=27&page=1",
+        "icon": "special://skin/extras/icons/genre.png",
+        "target": "videos"
+    },
+    {
+        "label": "DETEKTIVNÍ",
+        "path": "plugin://plugin.video.play_er/?action=listing_genre&type=movie&id=80&page=1",
+        "icon": "special://skin/extras/icons/genre.png",
+        "target": "videos"
+    },
+    {
+        "label": "DRAMATICKÉ",
+        "path": "plugin://plugin.video.play_er/?action=listing_genre&type=movie&id=18&page=1",
+        "icon": "special://skin/extras/icons/genre.png",
+        "target": "videos"
+    },
+    {
+        "label": "DOBRODRUŽNÉ",
+        "path": "plugin://plugin.video.play_er/?action=listing_genre&type=movie&id=12&page=1",
+        "icon": "special://skin/extras/icons/genre.png",
+        "target": "videos"
+    },
+    {
+        "label": "KOMEDIÁLNÍ",
+        "path": "plugin://plugin.video.play_er/?action=listing_genre&type=movie&id=35&page=1",
+        "icon": "special://skin/extras/icons/genre.png",
+        "target": "videos"
+    },
+    {
+        "label": "AKČNÍ",
+        "path": "plugin://plugin.video.play_er/?action=listing_genre&type=movie&id=28&page=1",
+        "icon": "special://skin/extras/icons/genre.png",
+        "target": "videos"
+    },
+    {
+        "label": "HISTORICKÉ",
+        "path": "plugin://plugin.video.play_er/?action=listing_genre&type=movie&id=36&page=1",
+        "icon": "special://skin/extras/icons/genre.png",
+        "target": "videos"
+    },
+    {
+        "label": "VÁLEČNÉ",
+        "path": "plugin://plugin.video.play_er/?action=listing_genre&type=movie&id=10752&page=1",
+        "icon": "special://skin/extras/icons/genre.png",
+        "target": "videos"
+    },
+    {
+        "label": "DOKUMENTÁRNÍ",
+        "path": "plugin://plugin.video.play_er/?action=listing_genre&type=movie&id=99&page=1",
+        "icon": "special://skin/extras/icons/genre.png",
+        "target": "videos"
+    },
+    {
+        "label": "WESTERN",
+        "path": "plugin://plugin.video.play_er/?action=listing_genre&type=movie&id=37&page=1",
+        "icon": "special://skin/extras/icons/genre.png",
+        "target": "videos"
+    },
+    {
+        "label": "HUDEBNÍ",
+        "path": "plugin://plugin.video.play_er/?action=listing_genre&type=movie&id=10402&page=1",
+        "icon": "special://skin/extras/icons/genre.png",
+        "target": "videos"
+    },
+    {
+        "label": "TV FILM",
+        "path": "plugin://plugin.video.play_er/?action=listing_genre&type=movie&id=10770&page=1",
+        "icon": "special://skin/extras/icons/genre.png",
+        "target": "videos"
+    },
+    {
+        "label": "RODINNÉ",
+        "path": "plugin://plugin.video.play_er/?action=listing_genre&type=movie&id=10751&page=1",
+        "icon": "special://skin/extras/icons/genre.png",
+        "target": "videos"
+    },
+    {
+        "label": "ANIMOVANÉ",
+        "path": "plugin://plugin.video.play_er/?action=listing_genre&type=movie&id=16&page=1",
+        "icon": "special://skin/extras/icons/genre.png",
+        "target": "videos"
+    },
+    {
+        "label": "ROMANTICKÉ",
+        "path": "plugin://plugin.video.play_er/?action=listing_genre&type=movie&id=10749&page=1",
+        "icon": "special://skin/extras/icons/genre.png",
+        "target": "videos"
+    }
+]

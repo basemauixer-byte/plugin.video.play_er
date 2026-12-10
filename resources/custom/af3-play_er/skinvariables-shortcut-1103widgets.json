@@ -1,0 +1,32 @@
+[
+    {
+        "label": "[B][COLOR white][[/COLOR][COLOR red]  HUDBA  DOPORUČENÉ  [/COLOR][COLOR white]][/COLOR][/B]",
+        "path": "plugin://plugin.video.tube_er/?action=tubehaus_music&kind=recommended",
+        "icon": "special://home/media/PLAY-THEME/icons-bw/TUBE-ER---TRANSPARENT-VIDEO.webp",
+        "target": "videos",
+        "widget_limit": "20",
+        "widget_style": "Landscape",
+        "widget_combined": "False",
+        "disabled": ""
+    },
+    {
+        "label": "[B][COLOR orange]► [/COLOR][/B][COLOR orange]HUDBA[/COLOR] : DOPORUČENÉ TIPY",
+        "path": "plugin://plugin.video.tube_er/?action=music_recommendations&limit=20&widget_more=true",
+        "icon": "special://home/media/PLAY-THEME/icons-bw/TUBE-ER---TRANSPARENT-VIDEO.webp",
+        "target": "videos",
+        "widget_style": "Ranked",
+        "widget_limit": "20",
+        "widget_sortby": "userpreference",
+        "disabled": "True"
+    },
+    {
+        "label": "[B][COLOR orange]► [/COLOR][/B][COLOR orange]HUDBA[/COLOR] : VŠECHNY TIPY",
+        "path": "plugin://plugin.video.tube_er/?action=music_recommendations&limit=20&source=tips&widget_more=true",
+        "icon": "special://home/media/PLAY-THEME/icons-bw/TUBE-ER---TRANSPARENT-VIDEO.webp",
+        "target": "videos",
+        "widget_style": "Ranked",
+        "widget_limit": "20",
+        "widget_sortby": "userpreference",
+        "disabled": "True"
+    }
+]

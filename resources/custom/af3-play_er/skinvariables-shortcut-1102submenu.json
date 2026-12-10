@@ -1,0 +1,92 @@
+[
+    {
+        "label": "SCI-FI & FANTASY",
+        "path": "plugin://plugin.video.play_er/?action=listing_genre&type=tv&id=10765&page=1",
+        "icon": "special://skin/extras/icons/genre.png",
+        "target": "videos"
+    },
+    {
+        "label": "AKČNÍ & DOBRODRUŽNÉ",
+        "path": "plugin://plugin.video.play_er/?action=listing_genre&type=tv&id=10759&page=1",
+        "icon": "special://skin/extras/icons/genre.png",
+        "target": "videos"
+    },
+    {
+        "label": "MYSTERIÓZNÍ",
+        "path": "plugin://plugin.video.play_er/?action=listing_genre&type=tv&id=9648&page=1",
+        "icon": "special://skin/extras/icons/genre.png",
+        "target": "videos"
+    },
+    {
+        "label": "DETEKTIVNÍ",
+        "path": "plugin://plugin.video.play_er/?action=listing_genre&type=tv&id=80&page=1",
+        "icon": "special://skin/extras/icons/genre.png",
+        "target": "videos"
+    },
+    {
+        "label": "DRAMATICKÉ",
+        "path": "plugin://plugin.video.play_er/?action=listing_genre&type=tv&id=18&page=1",
+        "icon": "special://skin/extras/icons/genre.png",
+        "target": "videos"
+    },
+    {
+        "label": "KOMEDIÁLNÍ",
+        "path": "plugin://plugin.video.play_er/?action=listing_genre&type=tv&id=35&page=1",
+        "icon": "special://skin/extras/icons/genre.png",
+        "target": "videos"
+    },
+    {
+        "label": "WESTERNY",
+        "path": "plugin://plugin.video.play_er/?action=listing_genre&type=tv&id=37&page=1",
+        "icon": "special://skin/extras/icons/genre.png",
+        "target": "videos"
+    },
+    {
+        "label": "VÁLEČNÉ & POLITICKÉ",
+        "path": "plugin://plugin.video.play_er/?action=listing_genre&type=tv&id=10768&page=1",
+        "icon": "special://skin/extras/icons/genre.png",
+        "target": "videos"
+    },
+    {
+        "label": "DOKUMENTÁRNÍ",
+        "path": "plugin://plugin.video.play_er/?action=listing_genre&type=tv&id=99&page=1",
+        "icon": "special://skin/extras/icons/genre.png",
+        "target": "videos"
+    },
+    {
+        "label": "ANIMOVANÉ",
+        "path": "plugin://plugin.video.play_er/?action=listing_genre&type=tv&id=16&page=1",
+        "icon": "special://skin/extras/icons/genre.png",
+        "target": "videos"
+    },
+    {
+        "label": "RODINNÉ",
+        "path": "plugin://plugin.video.play_er/?action=listing_genre&type=tv&id=10751&page=1",
+        "icon": "special://skin/extras/icons/genre.png",
+        "target": "videos"
+    },
+    {
+        "label": "REALITY SHOW",
+        "path": "plugin://plugin.video.play_er/?action=listing_genre&type=tv&id=10764&page=1",
+        "icon": "special://skin/extras/icons/genre.png",
+        "target": "videos"
+    },
+    {
+        "label": "ZPRAVODAJSTVÍ",
+        "path": "plugin://plugin.video.play_er/?action=listing_genre&type=tv&id=10763&page=1",
+        "icon": "special://skin/extras/icons/genre.png",
+        "target": "videos"
+    },
+    {
+        "label": "TELENOVELY",
+        "path": "plugin://plugin.video.play_er/?action=listing_genre&type=tv&id=10766&page=1",
+        "icon": "special://skin/extras/icons/genre.png",
+        "target": "videos"
+    },
+    {
+        "label": "TALK SHOW",
+        "path": "plugin://plugin.video.play_er/?action=listing_genre&type=tv&id=10767&page=1",
+        "icon": "special://skin/extras/icons/genre.png",
+        "target": "videos"
+    }
+]

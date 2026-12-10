@@ -1,0 +1,33 @@
+[
+    {
+        "label": "[ [COLOR orange] TMDB [/COLOR] ] :: MOVIES",
+        "path": "plugin://plugin.video.play_er/?action=af3_tmdb_search&type=movie&is_widget=true&q={query}",
+        "icon": "special://skin/extras/icons/film.png",
+        "target": "videos",
+        "widget_style": "Poster",
+        "disabled": ""
+    },
+    {
+        "label": "[ [COLOR orange] TMDB [/COLOR] ] :: TV-SHOW",
+        "path": "plugin://plugin.video.play_er/?action=af3_tmdb_search&type=tv&is_widget=true&q={query}",
+        "icon": "special://skin/extras/icons/tv.png",
+        "target": "videos",
+        "widget_style": "Poster",
+        "disabled": ""
+    },
+    {
+        "label": "[ [COLOR orange] PLAY.ER [/COLOR] ] :: SERVER",
+        "path": "plugin://plugin.video.play_er/?action=prehrajto_suggest&q={query}",
+        "icon": "special://home/media/PLAY-THEME/icons-bw/PLAY-ER---TRANSPARENT-VIDEO.webp",
+        "target": "videos",
+        "widget_style": "Poster",
+        "disabled": ""
+    },
+    {
+        "label": "[ [COLOR orange] TUBE.ER [/COLOR] ] :: YT-MEDIA",
+        "path": "plugin://plugin.video.tube_er/?action=af3_search&q=",
+        "icon": "special://home/media/PLAY-THEME/icons-bw/TUBE-ER---TRANSPARENT-VIDEO.webp",
+        "target": "videos",
+        "widget_style": "Poster"
+    }
+]

@@ -1,0 +1,8 @@
+[
+    {
+        "label": "[B][COLOR orange]| CAMERA |[/COLOR][/B]",
+        "path": "RunScript(script.camera)",
+        "icon": "special://skin/extras/icons/camera.png",
+        "target": ""
+    }
+]

@@ -1,0 +1,46 @@
+[
+    {
+        "label": "[B][COLOR orange]► [/COLOR][/B][COLOR orange][ SERVICE ][/COLOR]  STREAM",
+        "path": "plugin://plugin.program.sf_autowidget/?mode=group&group=tmdb_stream-1782500001.111111&refresh=&reload=",
+        "icon": "special://home/media/PLAY-THEME/icons-bw/PLAY-ER---TRANSPARENT-VIDEO.webp",
+        "target": "videos",
+        "widget_sortby": "userpreference",
+        "widget_style": "Board"
+    },
+    {
+        "label": "[B][COLOR orange]► [/COLOR][/B][COLOR orange]PLAY-BACK[/COLOR] : SERIÁLY",
+        "path": "plugin://plugin.video.play_er/?action=list_recommendations_from_history_series&name=list_recommendations_from_history_series_quick_play&is_widget=true&widget_limit=14&widget_more=true",
+        "icon": "special://home/media/PLAY-THEME/icons-bw/PLAY-ER---TRANSPARENT-VIDEO.webp",
+        "target": "videos",
+        "widget_style": "Landscape",
+        "widget_limit": "15",
+        "widget_sortby": "default"
+    },
+    {
+        "label": "[B][COLOR orange]► [/COLOR][/B][COLOR orange]WATCH-LATER[/COLOR] : SERIÁLY",
+        "path": "plugin://plugin.video.play_er/?action=list_recommendations_from_watch_later_series&name=list_recommendations_from_watch_later_series_quick_play&is_widget=true&widget_limit=14&widget_more=true",
+        "icon": "special://home/media/PLAY-THEME/icons-bw/PLAY-ER---TRANSPARENT-VIDEO.webp",
+        "target": "videos",
+        "widget_sortby": "default",
+        "widget_limit": "15",
+        "widget_style": "Landscape"
+    },
+    {
+        "label": "[B][COLOR orange]► [/COLOR][/B][COLOR mediumslateblue]STREMIO[/COLOR] : SERIÁLY DABING",
+        "path": "plugin://plugin.video.play_er/?action=stremio_items&cat_id=czdabing_series&cat_type=series&skip=0&is_widget=true&widget_limit=19&widget_more=true",
+        "icon": "special://home/media/PLAY-THEME/icons-bw/PLAY-ER---TRANSPARENT-VIDEO.webp",
+        "target": "videos",
+        "widget_style": "Poster",
+        "widget_limit": "20",
+        "widget_sortby": "userpreference"
+    },
+    {
+        "label": "[B][COLOR orange]► [/COLOR][/B][COLOR deepskyblue]TMDB[/COLOR] : TRENDY TÝDEN",
+        "icon": "special://home/media/PLAY-THEME/icons-bw/PLAY-ER---TRANSPARENT-VIDEO.webp",
+        "path": "plugin://plugin.video.play_er/?action=listing_trending&type=tv&page=1&time_window=week&is_widget=true&widget_limit=19&widget_more=true",
+        "target": "videos",
+        "widget_style": "Poster",
+        "widget_limit": "20",
+        "widget_sortby": "userpreference"
+    }
+]

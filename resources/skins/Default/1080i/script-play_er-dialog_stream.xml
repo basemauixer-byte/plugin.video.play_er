@@ -1,0 +1,439 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<window>
+    <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>
+    <animation effect="fade" start="100" end="0" time="150">WindowClose</animation>
+    <controls>
+
+        <control type="group">
+            <centerleft>50%</centerleft>
+            <centertop>50%</centertop>
+            <width>1560</width>
+            <height>856</height>
+
+            <!-- =========================================================================
+            PODKRES OKNA  ( OBDÉLNÍKOVÉ POZADÍ )  -  Obdélníkové pozadí  ( white.webp )
+            ========================================================================== -->
+
+            <control type="image">
+
+                <left>0</left>
+                <top>0</top>
+                <width>1560</width>
+                <height>856</height>
+                <texture fallback="common/white.webp">common/white.webp</texture>
+                <colordiffuse>$INFO[Window.Property(play_er.Background)]</colordiffuse>
+                <animation effect="fade" start="95" end="95" time="0" condition="Integer.IsEqual(Window.Property(play_er.BackgroundTransparency),5)">Conditional</animation>
+                <animation effect="fade" start="90" end="90" time="0" condition="Integer.IsEqual(Window.Property(play_er.BackgroundTransparency),10)">Conditional</animation>
+                <animation effect="fade" start="85" end="85" time="0" condition="Integer.IsEqual(Window.Property(play_er.BackgroundTransparency),15)">Conditional</animation>
+                <animation effect="fade" start="80" end="80" time="0" condition="Integer.IsEqual(Window.Property(play_er.BackgroundTransparency),20)">Conditional</animation>
+                <animation effect="fade" start="75" end="75" time="0" condition="Integer.IsEqual(Window.Property(play_er.BackgroundTransparency),25)">Conditional</animation>
+                <animation effect="fade" start="70" end="70" time="0" condition="Integer.IsEqual(Window.Property(play_er.BackgroundTransparency),30)">Conditional</animation>
+                <animation effect="fade" start="65" end="65" time="0" condition="Integer.IsEqual(Window.Property(play_er.BackgroundTransparency),35)">Conditional</animation>
+                <animation effect="fade" start="60" end="60" time="0" condition="Integer.IsEqual(Window.Property(play_er.BackgroundTransparency),40)">Conditional</animation>
+                <animation effect="fade" start="55" end="55" time="0" condition="Integer.IsEqual(Window.Property(play_er.BackgroundTransparency),45)">Conditional</animation>
+                <animation effect="fade" start="50" end="50" time="0" condition="Integer.IsEqual(Window.Property(play_er.BackgroundTransparency),50)">Conditional</animation>
+                <animation effect="fade" start="45" end="45" time="0" condition="Integer.IsEqual(Window.Property(play_er.BackgroundTransparency),55)">Conditional</animation>
+                <animation effect="fade" start="40" end="40" time="0" condition="Integer.IsEqual(Window.Property(play_er.BackgroundTransparency),60)">Conditional</animation>
+                <animation effect="fade" start="35" end="35" time="0" condition="Integer.IsEqual(Window.Property(play_er.BackgroundTransparency),65)">Conditional</animation>
+                <animation effect="fade" start="30" end="30" time="0" condition="Integer.IsEqual(Window.Property(play_er.BackgroundTransparency),70)">Conditional</animation>
+                <animation effect="fade" start="25" end="25" time="0" condition="Integer.IsEqual(Window.Property(play_er.BackgroundTransparency),75)">Conditional</animation>
+                <animation effect="fade" start="20" end="20" time="0" condition="Integer.IsEqual(Window.Property(play_er.BackgroundTransparency),80)">Conditional</animation>
+            </control>
+
+            <control type="label">
+                <left>30</left>
+                <top>20</top>
+                <width>1500</width>
+                <height>40</height>
+                <font>font14</font>
+                <textcolor>FFFFAA55</textcolor><shadowcolor>FF000000</shadowcolor>
+                <align>center</align><aligny>center</aligny>
+                <label>[B] ○   STREAM DASHBOARD  ::  PLAYBACK CONTROL   ○ [/B]</label>
+            </control>
+
+            <control type="image">
+                <left>30</left>
+                <top>70</top>
+                <width>1500</width>
+                <height>2</height>
+                <texture>common/white.webp</texture>
+                <colordiffuse>55FFFFFF</colordiffuse>
+            </control>
+
+            <!-- ================= LEVÝ PANEL ================= -->
+
+            <control type="label">
+                <left>50</left>
+                <top>90</top>
+                <width>680</width>
+                <height>30</height>
+                <font>font_main_bold</font>
+                <textcolor>$INFO[Window.Property(play_er.Muted)]</textcolor>
+                <label>[B] [    KVALITA STREAMU  /  STREAM PREDICTION    ][/B]</label>
+            </control>
+
+            <control type="list" id="1000">
+                <left>50</left>
+                <top>140</top>
+                <width>680</width>
+                <height>180</height>
+                <onup>5001</onup>
+                <ondown>4101</ondown>
+                <onright>3001</onright>
+                <pagecontrol>60</pagecontrol>
+                <scrolltime>200</scrolltime>
+
+                <itemlayout height="60" width="680">
+                    <control type="image">
+                        <left>0</left>
+                        <top>0</top>
+                        <width>100%</width>
+                        <height>54</height>
+                        <texture border="20" fallback="common/white.webp">common/selectbox_thin.webp</texture>
+                        <colordiffuse>4DFF9900</colordiffuse>
+                    </control>
+                    <control type="label">
+                        <left>20</left>
+                        <top>0</top>
+                        <width>640</width>
+                        <height>54</height>
+                        <font>font13</font>
+                        <textcolor>$INFO[Window.Property(play_er.Text)]</textcolor>
+                        <label>[B]$INFO[ListItem.Label][/B]</label>
+                        <aligny>center</aligny>
+                    </control>
+                </itemlayout>
+
+                <focusedlayout height="60" width="680">
+                    <control type="image">
+                        <left>0</left>
+                        <top>0</top>
+                        <width>100%</width>
+                        <height>54</height>
+                        <texture border="20" fallback="common/white.webp">common/selectbox_thin.webp</texture>
+                        <colordiffuse>FFFF9900</colordiffuse>
+                    </control>
+                    <control type="label">
+                        <left>20</left>
+                        <top>0</top>
+                        <width>640</width>
+                        <height>54</height>
+                        <font>font13</font>
+                        <textcolor>$INFO[Window.Property(play_er.Text)]</textcolor>
+                        <label>[B]$INFO[ListItem.Label][/B]</label>
+                        <aligny>center</aligny>
+                        <animation effect="zoom" start="100" end="103" center="auto" time="150">Focus</animation>
+                    </control>
+                </focusedlayout>
+            </control>
+
+            <control type="scrollbar" id="60">
+
+                <!-- PRE-EMPTIVE AND FILTERS : explicit focus return and visible scrollbar -->
+
+                <onleft>1000</onleft><onright>1000</onright>
+                <onup>1000</onup><ondown>1000</ondown>
+                <texturesliderbackground colordiffuse="33FFFFFF">common/white.webp</texturesliderbackground>
+                <texturesliderbar colordiffuse="FF999999">common/scrollv.webp</texturesliderbar>
+                <texturesliderbarfocus colordiffuse="FFFF9900">common/scrollv.webp</texturesliderbarfocus>
+                <left>740</left>
+                <top>140</top>
+                <width>8</width>
+                <height>180</height>
+                <showonepage>false</showonepage>
+                <orientation>vertical</orientation>
+            </control>
+
+            <control type="image">
+                <left>50</left>
+                <top>330</top>
+                <width>680</width>
+                <height>2</height>
+                <texture>common/white.webp</texture>
+                <colordiffuse>33FFFFFF</colordiffuse>
+            </control>
+
+            <control type="button" id="4101">
+                <left>50</left><top>350</top>
+                <width>680</width><height>50</height>
+                <font>font12</font><textcolor>$INFO[Window.Property(play_er.Text)]</textcolor>
+                <focusedcolor>$INFO[Window.Property(play_er.Text)]</focusedcolor>
+                <texturefocus border="20" colordiffuse="FFFF9900">common/selectbox_thin.webp</texturefocus>
+                <texturenofocus border="20" colordiffuse="26FFFFFF">common/selectbox_thin.webp</texturenofocus>
+                <align>center</align><aligny>center</aligny>
+                <label>[B]POVOLIT PREDIKCI NÁZVŮ : -[/B]</label>
+                <onleft>3001</onleft><onright>3001</onright><onup>1000</onup><ondown>4102</ondown>
+            </control>
+
+            <control type="button" id="4102">
+                <left>50</left><top>410</top>
+                <width>680</width><height>50</height>
+                <font>font12</font><textcolor>$INFO[Window.Property(play_er.Text)]</textcolor>
+                <focusedcolor>$INFO[Window.Property(play_er.Text)]</focusedcolor>
+                <texturefocus border="20" colordiffuse="FFFF9900">common/selectbox_thin.webp</texturefocus>
+                <texturenofocus border="20" colordiffuse="26FFFFFF">common/selectbox_thin.webp</texturenofocus>
+                <align>center</align><aligny>center</aligny>
+                <label>[B]NESHODA UKONČÍ PLAYLIST : -[/B]</label>
+                <onleft>3001</onleft><onright>3001</onright><onup>4101</onup><ondown>4103</ondown>
+            </control>
+
+            <control type="button" id="4103">
+                <left>50</left><top>470</top>
+                <width>680</width><height>50</height>
+                <font>font12</font><textcolor>$INFO[Window.Property(play_er.Text)]</textcolor>
+                <focusedcolor>$INFO[Window.Property(play_er.Text)]</focusedcolor>
+                <texturefocus border="20" colordiffuse="FFFF9900">common/selectbox_thin.webp</texturefocus>
+                <texturenofocus border="20" colordiffuse="26FFFFFF">common/selectbox_thin.webp</texturenofocus>
+                <align>center</align><aligny>center</aligny>
+                <label>[B]POVOLIT MANUÁLNÍ VÝBĚR : -[/B]</label>
+                <onleft>3001</onleft><onright>3001</onright><onup>4102</onup><ondown>4105</ondown>
+            </control>
+
+            <!-- SVISLÝ ODDĚLOVAČ -->
+
+            <control type="image">
+                <left>779</left>
+                <top>90</top>
+                <width>2</width>
+                <height>638</height>
+                <texture>common/white.webp</texture>
+                <colordiffuse>33FFFFFF</colordiffuse>
+            </control>
+
+            <!-- ================= PRAVÝ PANEL ================= -->
+
+            <control type="label">
+                <left>830</left>
+                <top>90</top>
+                <width>680</width>
+                <height>30</height>
+                <font>font_main_bold</font>
+                <textcolor>$INFO[Window.Property(play_er.Muted)]</textcolor>
+                <label>[B] [   NASTAVENÍ STREAMU  /  OMEZENÍ PŘIPOJENÍ   ][/B]</label>
+            </control>
+
+            <control type="button" id="3001">
+                <left>830</left><top>140</top>
+                <width>680</width><height>54</height>
+                <font>font_main_bold</font><textcolor>$INFO[Window.Property(play_er.Text)]</textcolor>
+                <focusedcolor>$INFO[Window.Property(play_er.Text)]</focusedcolor>
+                <texturefocus border="20" colordiffuse="FFFF9900">common/selectbox_thin.webp</texturefocus>
+                <texturenofocus border="20" colordiffuse="4DFF9900">common/selectbox_thin.webp</texturenofocus>
+                <align>center</align><aligny>center</aligny>
+                <label>[B]REŽIM VOLBY STREAMU : -[/B]</label>
+                <onleft>1000</onleft><onright>1000</onright><ondown>3002</ondown><onup>5002</onup>
+            </control>
+
+            <control type="button" id="3002">
+                <left>830</left><top>200</top>
+                <width>680</width><height>54</height>
+                <font>font_main_bold</font><textcolor>$INFO[Window.Property(play_er.Text)]</textcolor>
+                <focusedcolor>$INFO[Window.Property(play_er.Text)]</focusedcolor>
+                <texturefocus border="20" colordiffuse="FFFF9900">common/selectbox_thin.webp</texturefocus>
+                <texturenofocus border="20" colordiffuse="4DFF9900">common/selectbox_thin.webp</texturenofocus>
+                <align>center</align><aligny>center</aligny>
+                <label>[B]PREFEROVANÁ KVALITA : -[/B]</label>
+                <onleft>1000</onleft><onright>1000</onright><ondown>3003</ondown><onup>3001</onup>
+            </control>
+
+            <control type="button" id="3003">
+                <left>830</left><top>260</top>
+                <width>680</width><height>54</height>
+                <font>font_main_bold</font><textcolor>$INFO[Window.Property(play_er.Text)]</textcolor>
+                <focusedcolor>$INFO[Window.Property(play_er.Text)]</focusedcolor>
+                <texturefocus border="20" colordiffuse="FFFF9900">common/selectbox_thin.webp</texturefocus>
+                <texturenofocus border="20" colordiffuse="4DFF9900">common/selectbox_thin.webp</texturenofocus>
+                <align>center</align><aligny>center</aligny>
+                <label>[B]SEŘADIT PODLE POČTU LIKED : -[/B]</label>
+                <onleft>1000</onleft><onright>1000</onright><ondown>3006</ondown><onup>3002</onup>
+            </control>
+
+            <control type="image">
+                <left>830</left>
+                <top>330</top>
+                <width>680</width>
+                <height>2</height>
+                <texture>common/white.webp</texture>
+                <colordiffuse>33FFFFFF</colordiffuse>
+            </control>
+
+            <control type="button" id="3006">
+                <left>830</left><top>350</top>
+                <width>680</width><height>50</height>
+                <font>font12</font><textcolor>$INFO[Window.Property(play_er.Text)]</textcolor>
+                <focusedcolor>$INFO[Window.Property(play_er.Text)]</focusedcolor>
+                <texturefocus border="20" colordiffuse="FFFF9900">common/selectbox_thin.webp</texturefocus>
+                <texturenofocus border="20" colordiffuse="26FFFFFF">common/selectbox_thin.webp</texturenofocus>
+                <align>center</align><aligny>center</aligny>
+                <label>[B]AUTO DOWN-STREAM : -[/B]</label>
+                <onleft>1000</onleft><onright>1000</onright><ondown>3005</ondown><onup>3003</onup>
+            </control>
+
+            <control type="label" id="3004">
+                <left>830</left>
+                <top>434</top>
+                <width>680</width>
+                <height>30</height>
+                <font>font12</font>
+                <textcolor>FFFF9900</textcolor>
+                <align>center</align>
+                <label>[B]MAX BANDWIDTH : -[/B]</label>
+            </control>
+
+            <control type="slider" id="3005">
+                <orientation>horizontal</orientation>
+
+                <!-- 600x40 track with transparent padding: thin rail, full mouse target.
+                     Matching 40px texture heights keep Kodi's nib scale at 1:1. -->
+
+                <texturesliderbar colordiffuse="66FFFFFF">play_er/stream-slider-track.png</texturesliderbar>
+                <textureslidernib colordiffuse="$INFO[Window.Property(play_er.Muted)]">play_er/stream-slider-thumb.png</textureslidernib>
+                <textureslidernibfocus colordiffuse="FFFF9900">play_er/stream-slider-thumb-focus.png</textureslidernibfocus>
+                <left>830</left>
+                <top>464</top>
+                <width>680</width>
+                <height>40</height>
+                <onleft>1000</onleft><onright>1000</onright><ondown>3008</ondown><onup>3006</onup>
+            </control>
+
+            <control type="label" id="3007">
+                <left>830</left>
+                <top>514</top>
+                <width>680</width>
+                <height>30</height>
+                <font>font12</font>
+                <textcolor>FFFF9900</textcolor>
+                <align>center</align>
+                <label>[B]TOLERANCE LAGOVÁNÍ : -[/B]</label>
+            </control>
+
+            <control type="slider" id="3008">
+                <orientation>horizontal</orientation>
+
+                <!-- 600x40 track with transparent padding: thin rail, full mouse target.
+                     Matching 40px texture heights keep Kodi's nib scale at 1:1. -->
+
+                <texturesliderbar colordiffuse="66FFFFFF">play_er/stream-slider-track.png</texturesliderbar>
+                <textureslidernib colordiffuse="$INFO[Window.Property(play_er.Muted)]">play_er/stream-slider-thumb.png</textureslidernib>
+                <textureslidernibfocus colordiffuse="FFFF9900">play_er/stream-slider-thumb-focus.png</textureslidernibfocus>
+                <left>830</left>
+                <top>544</top>
+                <width>680</width>
+                <height>40</height>
+                <onleft>4101</onleft><onright>4101</onright><ondown>3010</ondown><onup>3005</onup>
+            </control>
+
+            <control type="label" id="3009">
+                <left>830</left>
+                <top>594</top>
+                <width>680</width>
+                <height>30</height>
+                <font>font12</font>
+                <textcolor>FFFF9900</textcolor>
+                <align>center</align>
+                <label>[B]POČET NÁSLEDUJÍCÍCH EPIZOD : -[/B]</label>
+            </control>
+
+            <control type="slider" id="3010">
+                <orientation>horizontal</orientation>
+
+                <!-- 600x40 track with transparent padding: thin rail, full mouse target.
+                     Matching 40px texture heights keep Kodi's nib scale at 1:1. -->
+
+                <texturesliderbar colordiffuse="66FFFFFF">play_er/stream-slider-track.png</texturesliderbar>
+                <textureslidernib colordiffuse="$INFO[Window.Property(play_er.Muted)]">play_er/stream-slider-thumb.png</textureslidernib>
+                <textureslidernibfocus colordiffuse="FFFF9900">play_er/stream-slider-thumb-focus.png</textureslidernibfocus>
+                <left>830</left>
+                <top>624</top>
+                <width>680</width>
+                <height>40</height>
+                <onleft>4101</onleft><onright>4101</onright><ondown>5002</ondown><onup>3008</onup>
+            </control>
+
+            <control type="label" id="4104">
+                <left>50</left><top>540</top>
+                <width>680</width><height>30</height>
+                <font>font12</font>
+                <textcolor>FFFF9900</textcolor>
+                <align>center</align>
+                <label>[B]MIN. PODOBNOST NÁZVU SOUBORU : -[/B]</label>
+            </control>
+
+            <control type="slider" id="4105">
+                <orientation>horizontal</orientation>
+
+                <!-- 600x40 track with transparent padding: thin rail, full mouse target.
+                     Matching 40px texture heights keep Kodi's nib scale at 1:1. -->
+
+                <texturesliderbar colordiffuse="66FFFFFF">play_er/stream-slider-track.png</texturesliderbar>
+                <textureslidernib colordiffuse="$INFO[Window.Property(play_er.Muted)]">play_er/stream-slider-thumb.png</textureslidernib>
+                <textureslidernibfocus colordiffuse="FFFF9900">play_er/stream-slider-thumb-focus.png</textureslidernibfocus>
+                <left>50</left>
+                <top>570</top>
+                <width>680</width>
+                <height>40</height>
+                <ondown>4107</ondown><onup>4103</onup>
+            </control>
+
+            <control type="label" id="4106">
+                <left>50</left><top>620</top>
+                <width>680</width><height>30</height>
+                <font>font12</font>
+                <textcolor>FFFF9900</textcolor>
+                <align>center</align>
+                <label>[B]MIN. SHODA VELIKOSTI SOUBORU : -[/B]</label>
+            </control>
+
+            <control type="slider" id="4107">
+                <orientation>horizontal</orientation>
+
+                <!-- 600x40 track with transparent padding: thin rail, full mouse target.
+                     Matching 40px texture heights keep Kodi's nib scale at 1:1. -->
+
+                <texturesliderbar colordiffuse="66FFFFFF">play_er/stream-slider-track.png</texturesliderbar>
+                <textureslidernib colordiffuse="$INFO[Window.Property(play_er.Muted)]">play_er/stream-slider-thumb.png</textureslidernib>
+                <textureslidernibfocus colordiffuse="FFFF9900">play_er/stream-slider-thumb-focus.png</textureslidernibfocus>
+                <left>50</left>
+                <top>650</top>
+                <width>680</width>
+                <height>40</height>
+                <ondown>5001</ondown><onup>4105</onup>
+            </control>
+
+            <control type="image">
+                <left>50</left><top>738</top>
+                <width>1460</width><height>2</height>
+                <texture>common/white.webp</texture>
+                <colordiffuse>33FFFFFF</colordiffuse>
+            </control>
+
+            <!-- AKCE POD LEVÝM A PRAVÝM PANELEM -->
+
+            <control type="button" id="5002">
+                <left>830</left><top>762</top>
+                <width>680</width><height>64</height>
+                <font>font_main_bold</font><textcolor>$INFO[Window.Property(play_er.Text)]</textcolor>
+                <focusedcolor>$INFO[Window.Property(play_er.Text)]</focusedcolor>
+                <texturefocus border="20" colordiffuse="D92C689E">common/selectbox_thin.webp</texturefocus>
+                <texturenofocus border="20" colordiffuse="80204464">common/selectbox_thin.webp</texturenofocus>
+                <align>center</align><aligny>center</aligny>
+                <label>[B][ DIALOG ] :: MAIN MENU[/B]</label>
+                <onleft>5001</onleft><onright>5001</onright><ondown>3001</ondown><onup>3010</onup>
+            </control>
+
+            <control type="button" id="5001">
+                <left>50</left><top>762</top>
+                <width>680</width><height>64</height>
+                <font>font_main_bold</font><textcolor>$INFO[Window.Property(play_er.Text)]</textcolor>
+                <focusedcolor>$INFO[Window.Property(play_er.Text)]</focusedcolor>
+                <texturefocus border="20" colordiffuse="D92C689E">common/selectbox_thin.webp</texturefocus>
+                <texturenofocus border="20" colordiffuse="80204464">common/selectbox_thin.webp</texturenofocus>
+                <align>center</align><aligny>center</aligny>
+                <label>[B][ DIALOG ] :: SKIP INTRO[/B]</label>
+                <onleft>5002</onleft><onright>5002</onright><ondown>1000</ondown><onup>4107</onup>
+            </control>
+
+        </control>
+    </controls>
+</window>

@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<window>
+    <!-- The dynamic list is empty until onInit; focus an available button first. -->
+    <defaultcontrol>2012</defaultcontrol>
+    <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>
+    <animation effect="fade" start="100" end="0" time="150">WindowClose</animation>
+    <controls>
+
+        <control type="group">
+            <centerleft>50%</centerleft><centertop>50%</centertop>
+            <width>1400</width><height>760</height>
+            <control type="image">
+                <width>100%</width><height>100%</height>
+                <texture border="30" fallback="common/white.webp">common/dialog.webp</texture>
+                <colordiffuse>$INFO[Window.Property(play_er.Background)]</colordiffuse>
+                <animation effect="fade" start="95" end="95" time="0" condition="Integer.IsEqual(Window.Property(play_er.BackgroundTransparency),5)">Conditional</animation>
+                <animation effect="fade" start="90" end="90" time="0" condition="Integer.IsEqual(Window.Property(play_er.BackgroundTransparency),10)">Conditional</animation>
+                <animation effect="fade" start="85" end="85" time="0" condition="Integer.IsEqual(Window.Property(play_er.BackgroundTransparency),15)">Conditional</animation>
+                <animation effect="fade" start="80" end="80" time="0" condition="Integer.IsEqual(Window.Property(play_er.BackgroundTransparency),20)">Conditional</animation>
+                <animation effect="fade" start="75" end="75" time="0" condition="Integer.IsEqual(Window.Property(play_er.BackgroundTransparency),25)">Conditional</animation>
+                <animation effect="fade" start="70" end="70" time="0" condition="Integer.IsEqual(Window.Property(play_er.BackgroundTransparency),30)">Conditional</animation>
+                <animation effect="fade" start="65" end="65" time="0" condition="Integer.IsEqual(Window.Property(play_er.BackgroundTransparency),35)">Conditional</animation>
+                <animation effect="fade" start="60" end="60" time="0" condition="Integer.IsEqual(Window.Property(play_er.BackgroundTransparency),40)">Conditional</animation>
+                <animation effect="fade" start="55" end="55" time="0" condition="Integer.IsEqual(Window.Property(play_er.BackgroundTransparency),45)">Conditional</animation>
+                <animation effect="fade" start="50" end="50" time="0" condition="Integer.IsEqual(Window.Property(play_er.BackgroundTransparency),50)">Conditional</animation>
+                <animation effect="fade" start="45" end="45" time="0" condition="Integer.IsEqual(Window.Property(play_er.BackgroundTransparency),55)">Conditional</animation>
+                <animation effect="fade" start="40" end="40" time="0" condition="Integer.IsEqual(Window.Property(play_er.BackgroundTransparency),60)">Conditional</animation>
+                <animation effect="fade" start="35" end="35" time="0" condition="Integer.IsEqual(Window.Property(play_er.BackgroundTransparency),65)">Conditional</animation>
+                <animation effect="fade" start="30" end="30" time="0" condition="Integer.IsEqual(Window.Property(play_er.BackgroundTransparency),70)">Conditional</animation>
+                <animation effect="fade" start="25" end="25" time="0" condition="Integer.IsEqual(Window.Property(play_er.BackgroundTransparency),75)">Conditional</animation>
+                <animation effect="fade" start="20" end="20" time="0" condition="Integer.IsEqual(Window.Property(play_er.BackgroundTransparency),80)">Conditional</animation>
+            </control>
+
+            <control type="label">
+                <left>40</left><top>20</top><width>1320</width><height>50</height>
+                <font>font14</font><align>center</align><aligny>center</aligny>
+                <textcolor>FFFFAA55</textcolor><shadowcolor>FF000000</shadowcolor>
+                <label>TELEGRAM</label>
+            </control>
+
+            <control type="image">
+                <left>32</left><top>78</top><width>1336</width><height>2</height>
+                <texture>common/white.webp</texture><colordiffuse>55FFFFFF</colordiffuse>
+            </control>
+
+            <control type="label">
+                <left>45</left><top>92</top><width>725</width><height>44</height>
+                <font>font_main_bold</font><align>left</align><aligny>center</aligny>
+                <textcolor>$INFO[Window.Property(play_er.Muted)]</textcolor>
+                <label>$ADDON[plugin.video.play_er 35630]</label>
+            </control>
+
+            <control type="list" id="1000">
+                <left>45</left><top>151</top><width>725</width><height>540</height>
+                <onright>2010</onright><onleft>2012</onleft>
+                <scrolltime>180</scrolltime>
+                <itemlayout width="725" height="60">
+                    <control type="image">
+                        <width>725</width><height>56</height>
+                        <texture border="20" fallback="common/white.webp">common/selectbox_thin.webp</texture>
+                        <colordiffuse>26FFFFFF</colordiffuse>
+                    </control>
+                    <control type="label">
+                <left>16</left><top>0</top><width>455</width><height>56</height>
+                <font>font13</font><align>left</align><aligny>center</aligny>
+                <textcolor>$INFO[Window.Property(play_er.Text)]</textcolor>
+                <label>$INFO[ListItem.Label]</label>
+            </control>
+                    <control type="label">
+                <left>485</left><top>0</top><width>224</width><height>56</height>
+                <font>font12</font><align>right</align><aligny>center</aligny>
+                <textcolor>$INFO[Window.Property(play_er.Muted)]</textcolor>
+                <label>$INFO[ListItem.Label2]</label>
+            </control>
+
+                </itemlayout>
+                <focusedlayout width="725" height="60">
+                    <control type="image">
+                        <width>725</width><height>56</height>
+                        <texture border="20" fallback="common/white.webp">common/selectbox_thin.webp</texture>
+                        <colordiffuse>FFFF9900</colordiffuse>
+                    </control>
+                    <control type="label">
+                <left>16</left><top>0</top><width>455</width><height>56</height>
+                <font>font13</font><align>left</align><aligny>center</aligny>
+                <textcolor>$INFO[Window.Property(play_er.Text)]</textcolor>
+                <label>$INFO[ListItem.Label]</label>
+
+            </control>
+                    <control type="label">
+                <left>485</left><top>0</top><width>224</width><height>56</height>
+                <font>font12</font><align>right</align><aligny>center</aligny>
+                <textcolor>$INFO[Window.Property(play_er.Muted)]</textcolor>
+                <label>$INFO[ListItem.Label2]</label>
+            </control>
+                </focusedlayout>
+            </control>
+
+            <control type="label">
+                <left>795</left><top>92</top><width>548</width><height>44</height>
+                <font>font_main_bold</font><align>left</align><aligny>center</aligny>
+                <textcolor>$INFO[Window.Property(play_er.Muted)]</textcolor>
+                <label>$ADDON[plugin.video.play_er 35637]</label>
+            </control>
+
+            <control type="textbox" id="2001">
+                <left>795</left><top>145</top><width>548</width><height>101</height>
+                <font>font13</font><textcolor>$INFO[Window.Property(play_er.Text)]</textcolor>
+            </control>
+
+            <control type="label">
+                <left>795</left><top>248</top><width>548</width><height>44</height>
+                <font>font_main_bold</font><align>left</align><aligny>center</aligny>
+                <textcolor>$INFO[Window.Property(play_er.Muted)]</textcolor>
+                <label>$ADDON[plugin.video.play_er 35638]</label>
+            </control>
+
+            <control type="textbox" id="2002">
+                <left>795</left><top>294</top><width>548</width><height>211</height>
+                <font>font13</font><textcolor>$INFO[Window.Property(play_er.Text)]</textcolor>
+            </control>
+
+            <control type="button" id="2010">
+                <left>795</left><top>510</top><width>270</width><height>54</height>
+                <font>font13</font><align>center</align><aligny>center</aligny>
+                <textcolor>$INFO[Window.Property(play_er.Text)]</textcolor>
+                <focusedcolor>$INFO[Window.Property(play_er.Text)]</focusedcolor>
+                <texturefocus border="20" colordiffuse="FFFF9900" fallback="common/white.webp">common/selectbox_thin.webp</texturefocus>
+                <texturenofocus border="20" colordiffuse="26FFFFFF" fallback="common/white.webp">common/selectbox_thin.webp</texturenofocus>
+                <label>$ADDON[plugin.video.play_er 35639]</label>
+                <onleft>1000</onleft><onright>2016</onright><onup>2011</onup><ondown>2013</ondown>
+            </control>
+
+            <control type="button" id="2016">
+                <left>1073</left><top>510</top><width>270</width><height>54</height>
+                <font>font13</font><align>center</align><aligny>center</aligny>
+                <textcolor>$INFO[Window.Property(play_er.Text)]</textcolor>
+                <focusedcolor>$INFO[Window.Property(play_er.Text)]</focusedcolor>
+                <texturefocus border="20" colordiffuse="FFFF9900" fallback="common/white.webp">common/selectbox_thin.webp</texturefocus>
+                <texturenofocus border="20" colordiffuse="26FFFFFF" fallback="common/white.webp">common/selectbox_thin.webp</texturenofocus>
+                <label>$ADDON[plugin.video.play_er 35660]</label>
+                <onleft>2010</onleft><onright>1000</onright><onup>2012</onup><ondown>2013</ondown>
+            </control>
+
+            <control type="button" id="2013">
+                <left>795</left><top>568</top><width>548</width><height>54</height>
+                <font>font13</font><align>center</align><aligny>center</aligny>
+                <textcolor>$INFO[Window.Property(play_er.Text)]</textcolor>
+                <focusedcolor>$INFO[Window.Property(play_er.Text)]</focusedcolor>
+                <texturefocus border="20" colordiffuse="FFFF9900" fallback="common/white.webp">common/selectbox_thin.webp</texturefocus>
+                <texturenofocus border="20" colordiffuse="26FFFFFF" fallback="common/white.webp">common/selectbox_thin.webp</texturenofocus>
+                <label>$ADDON[plugin.video.play_er 35650]</label>
+                <onleft>1000</onleft><onright>1000</onright><onup>2010</onup><ondown>2014</ondown>
+            </control>
+
+            <control type="button" id="2014">
+                <left>795</left><top>626</top><width>270</width><height>54</height>
+                <font>font13</font><align>center</align><aligny>center</aligny>
+                <textcolor>$INFO[Window.Property(play_er.Text)]</textcolor>
+                <focusedcolor>$INFO[Window.Property(play_er.Text)]</focusedcolor>
+                <texturefocus border="20" colordiffuse="FFFF9900" fallback="common/white.webp">common/selectbox_thin.webp</texturefocus>
+                <texturenofocus border="20" colordiffuse="26FFFFFF" fallback="common/white.webp">common/selectbox_thin.webp</texturenofocus>
+                <label>$ADDON[plugin.video.play_er 35656]</label>
+                <onleft>1000</onleft><onright>2015</onright><onup>2013</onup><ondown>2011</ondown>
+            </control>
+
+            <control type="button" id="2015">
+                <left>1073</left><top>626</top><width>270</width><height>54</height>
+                <font>font13</font><align>center</align><aligny>center</aligny>
+                <textcolor>$INFO[Window.Property(play_er.Text)]</textcolor>
+                <focusedcolor>$INFO[Window.Property(play_er.Text)]</focusedcolor>
+                <texturefocus border="20" colordiffuse="FFFF9900" fallback="common/white.webp">common/selectbox_thin.webp</texturefocus>
+                <texturenofocus border="20" colordiffuse="26FFFFFF" fallback="common/white.webp">common/selectbox_thin.webp</texturenofocus>
+                <label>$ADDON[plugin.video.play_er 35657]</label>
+                <onleft>2014</onleft><onright>1000</onright><onup>2013</onup><ondown>2012</ondown>
+            </control>
+
+            <control type="button" id="2011">
+                <left>795</left><top>684</top><width>270</width><height>54</height>
+                <font>font13</font><align>center</align><aligny>center</aligny>
+                <textcolor>$INFO[Window.Property(play_er.Text)]</textcolor>
+                <focusedcolor>$INFO[Window.Property(play_er.Text)]</focusedcolor>
+                <texturefocus border="20" colordiffuse="FFFF9900" fallback="common/white.webp">common/selectbox_thin.webp</texturefocus>
+                <texturenofocus border="20" colordiffuse="26FFFFFF" fallback="common/white.webp">common/selectbox_thin.webp</texturenofocus>
+                <label>$ADDON[plugin.video.play_er 35648]</label>
+                <onleft>1000</onleft><onright>2012</onright><onup>2014</onup><ondown>2010</ondown>
+            </control>
+
+            <control type="button" id="2012">
+                <left>1073</left><top>684</top><width>270</width><height>54</height>
+                <font>font13</font><align>center</align><aligny>center</aligny>
+                <textcolor>$INFO[Window.Property(play_er.Text)]</textcolor>
+                <focusedcolor>$INFO[Window.Property(play_er.Text)]</focusedcolor>
+                <texturefocus border="20" colordiffuse="FFFF9900" fallback="common/white.webp">common/selectbox_thin.webp</texturefocus>
+                <texturenofocus border="20" colordiffuse="26FFFFFF" fallback="common/white.webp">common/selectbox_thin.webp</texturenofocus>
+                <label>$ADDON[plugin.video.play_er 35649]</label>
+                <onleft>2011</onleft><onright>1000</onright><onup>2015</onup><ondown>2016</ondown>
+            </control>
+
+        </control>
+    </controls>
+</window>

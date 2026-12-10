@@ -1,0 +1,37 @@
+[
+    {
+        "label": "$ADDON[plugin.video.play_er 33069]",
+        "icon": "",
+        "path": "plugin://plugin.video.play_er/?action=listing_trending&type=tv&page=1&time_window=week&is_widget=true",
+        "target": "videos",
+        "widget_style": "Poster"
+    },
+    {
+        "label": "$ADDON[plugin.video.play_er 33070]",
+        "icon": "",
+        "path": "plugin://plugin.video.play_er/?action=listing_airing_today&type=tv&page=1&is_widget=true",
+        "target": "videos",
+        "widget_style": "Poster"
+    },
+    {
+        "label": "$ADDON[plugin.video.play_er 33071]",
+        "icon": "",
+        "path": "plugin://plugin.video.play_er/?action=listing_on_the_air&type=tv&page=1&is_widget=true",
+        "target": "videos",
+        "widget_style": "Poster"
+    },
+    {
+        "label": "$ADDON[plugin.video.play_er 33072]",
+        "icon": "",
+        "path": "plugin://plugin.video.play_er/?action=listing_top_rated&type=tv&page=1&is_widget=true",
+        "target": "videos",
+        "widget_style": "Poster"
+    },
+    {
+        "label": "$ADDON[plugin.video.play_er 33073]",
+        "icon": "",
+        "path": "plugin://plugin.video.play_er/?action=listing_discover&type=tv&page=1&genres=10765&days=365&min_votes=50&sort=vote_average.desc&widget_limit=12&is_widget=true",
+        "target": "videos",
+        "widget_style": "Poster"
+    }
+]

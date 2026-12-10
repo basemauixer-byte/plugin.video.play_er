@@ -1,0 +1,55 @@
+[
+    {
+        "label": "[B][COLOR limegreen]► [/COLOR][/B][COLOR red]IN-PROGRESS[/COLOR] : FILMY",
+        "path": "plugin://plugin.video.play_er/?action=trakt_in_progress&category=movies&is_widget=true&widget_limit=10&widget_more=true",
+        "icon": "special://home/media/PLAY-THEME/icons-bw/PLAY-ER---TRANSPARENT-VIDEO.webp",
+        "target": "videos",
+        "widget_style": "Timeline",
+        "widget_limit": "11"
+    },
+    {
+        "label": "[B][COLOR orange]► [/COLOR][/B][COLOR orange]PLAY-BACK[/COLOR] : FILMY",
+        "path": "plugin://plugin.video.play_er/?action=list_recommendations_from_history&name=list_recommendations_from_history_quick_play&is_widget=true&widget_limit=19&widget_more=true",
+        "icon": "special://home/media/PLAY-THEME/icons-bw/PLAY-ER---TRANSPARENT-VIDEO.webp",
+        "target": "videos",
+        "widget_style": "Poster",
+        "widget_limit": "20",
+        "widget_sortby": "default"
+    },
+    {
+        "label": "[B][COLOR orange]► [/COLOR][/B][COLOR orange]WATCH-LATER[/COLOR] : FILMY",
+        "path": "plugin://plugin.video.play_er/?action=list_recommendations_from_watch_later&name=list_recommendations_from_watch_later_quick_play&is_widget=true&widget_limit=19&widget_more=true",
+        "icon": "special://home/media/PLAY-THEME/icons-bw/PLAY-ER---TRANSPARENT-VIDEO.webp",
+        "target": "videos",
+        "widget_limit": "20",
+        "widget_style": "Poster",
+        "widget_sortby": "default"
+    },
+    {
+        "label": "[B][COLOR orange]► [/COLOR][/B][COLOR mediumslateblue]STREMIO[/COLOR] : FILMY DABING",
+        "path": "plugin://plugin.video.play_er/?action=stremio_items&cat_id=czdabing_movies&cat_type=movie&skip=0&is_widget=true&widget_limit=19&widget_more=true",
+        "icon": "special://home/media/PLAY-THEME/icons-bw/PLAY-ER---TRANSPARENT-VIDEO.webp",
+        "target": "videos",
+        "widget_style": "Poster",
+        "widget_limit": "20",
+        "widget_sortby": "userpreference"
+    },
+    {
+        "label": "[B][COLOR orange]► [/COLOR][/B][COLOR deepskyblue]TMDB[/COLOR] : TRENDY TÝDEN",
+        "icon": "special://home/media/PLAY-THEME/icons-bw/PLAY-ER---TRANSPARENT-VIDEO.webp",
+        "path": "plugin://plugin.video.play_er/?action=listing_trending&type=movie&page=1&time_window=week&is_widget=true&widget_limit=19&widget_more=true",
+        "target": "videos",
+        "widget_style": "Poster",
+        "widget_limit": "20",
+        "widget_sortby": "userpreference"
+    },
+    {
+        "label": "[B][COLOR orange]► [/COLOR][/B][COLOR deepskyblue]TMDB[/COLOR] : NYNÍ V KINECH",
+        "icon": "special://home/media/PLAY-THEME/icons-bw/PLAY-ER---TRANSPARENT-VIDEO.webp",
+        "path": "plugin://plugin.video.play_er/?action=listing_now_playing&type=movie&page=1&is_widget=true&widget_limit=19&widget_more=true",
+        "target": "videos",
+        "widget_style": "Poster",
+        "widget_limit": "20",
+        "widget_sortby": "userpreference"
+    }
+]

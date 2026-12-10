@@ -1,0 +1,20 @@
+[
+    {
+        "label": "MENU",
+        "path": "plugin://plugin.program.sf_autowidget/?content_type=executable",
+        "icon": "special://home/media/PLAY-THEME/icons-bw/PLAY-ER---TRANSPARENT-VIDEO.webp",
+        "target": "programs"
+    },
+    {
+        "label": "LOAD",
+        "path": "ReloadSkin",
+        "icon": "special://skin/extras/icons/wheelchair.png",
+        "target": ""
+    },
+    {
+        "label": "SKIN",
+        "path": "RunScript(context.south_fork.theme)",
+        "icon": "special://home/media/PLAY-THEME/icons-bw/PLAY-ER---TRANSPARENT-VIDEO.webp",
+        "target": ""
+    }
+]

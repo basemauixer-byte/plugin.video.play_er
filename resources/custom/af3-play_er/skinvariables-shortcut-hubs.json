@@ -1,0 +1,74 @@
+[
+    {
+        "label": "[B][  FILMY  ][/B]",
+        "icon": "special://skin/extras/icons/tmdb.png",
+        "path": "plugin://plugin.video.play_er/?action=listing_movie_category&name=&type=",
+        "target": "videos",
+        "window": "1101",
+        "slot": "01",
+        "disabled": ""
+    },
+    {
+        "label": "[B][  SERIÁL  ][/B]",
+        "icon": "special://skin/extras/icons/tmdb.png",
+        "path": "plugin://plugin.video.play_er/?action=listing_serie_category&name=&type=",
+        "target": "videos",
+        "window": "1102",
+        "slot": "02",
+        "disabled": ""
+    },
+    {
+        "label": "[  -LEFT-  ]",
+        "icon": "special://skin/extras/icons/flask.png",
+        "path": "noop",
+        "target": "",
+        "window": "1104",
+        "slot": "04",
+        "disabled": "True"
+    },
+    {
+        "label": "[B][  TUBE.ER  ][/B]",
+        "icon": "special://home/media/PLAY-THEME/icons-bw/TUBE-ER---TRANSPARENT-VIDEO.webp",
+        "path": "plugin://plugin.video.tube_er",
+        "target": "videos",
+        "window": "1103",
+        "slot": "03",
+        "disabled": ""
+    },
+    {
+        "label": "[  AIRED  ]",
+        "icon": "special://skin/extras/icons/trakt.png",
+        "path": "",
+        "target": "",
+        "window": "1106",
+        "slot": "06",
+        "disabled": "True"
+    },
+    {
+        "label": "[  LIVE-TV  ]",
+        "icon": "special://skin/extras/icons/livetv.png",
+        "path": "",
+        "target": "",
+        "window": "1107",
+        "slot": "07",
+        "disabled": "True"
+    },
+    {
+        "label": "[  ADDONS  ]",
+        "icon": "special://skin/extras/icons/addon.png",
+        "path": "",
+        "target": "",
+        "window": "1108",
+        "slot": "08",
+        "disabled": "True"
+    },
+    {
+        "label": "[  -RIGHT-  ]",
+        "icon": "special://skin/extras/icons/gear.png",
+        "path": "noop",
+        "target": "",
+        "window": "1109",
+        "slot": "09",
+        "disabled": "True"
+    }
+]

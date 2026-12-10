@@ -1,0 +1,38 @@
+[
+    {
+        "label": "[B][COLOR white][ [/COLOR][COLOR orange]   PROHLEDÁVAT   [/COLOR][COLOR white] ][/COLOR][/B]",
+        "path": "plugin://plugin.video.tube_er/?action=search&new=True",
+        "icon": "special://skin/extras/icons/search.png",
+        "target": "videos"
+    },
+    {
+        "label": "[COLOR white]HUDBA : [/COLOR][COLOR red]ZMRD|HAUS[/COLOR]",
+        "path": "plugin://plugin.video.tube_er/?action=tubehaus_music",
+        "icon": "special://skin/extras/icons/musicvideo.png",
+        "target": "videos"
+    },
+    {
+        "label": "[COLOR orange]► [/COLOR][COLOR white]RADIO   :   [/COLOR][COLOR 80FFB347]STYLY[/COLOR]",
+        "path": "RunScript(script.skinvariables,\"run_executebuiltin=PlayMedia(plugin://plugin.video.tube_er/?action=gen_playlist&mode=settings)\")",
+        "icon": "special://skin/extras/icons/radio.png",
+        "target": ""
+    },
+    {
+        "label": "[COLOR orange]► [/COLOR][COLOR white]HUDBA ŽEBŘÍČKY[/COLOR]",
+        "path": "plugin://plugin.video.tube_er/?action=tubehaus_music&kind=charts",
+        "icon": "special://skin/extras/icons/ranking-star.png",
+        "target": "videos"
+    },
+    {
+        "label": "[COLOR orange]► [/COLOR][COLOR white]ULOŽENÉ PLAYLISTY[/COLOR]",
+        "path": "plugin://plugin.video.tube_er/?action=local_playlists",
+        "icon": "special://skin/extras/icons/view-list.png",
+        "target": "videos"
+    },
+    {
+        "label": "[COLOR orange]► [/COLOR][COLOR white]SERVER MANAGER[/COLOR]",
+        "path": "RunScript(script.skinvariables,\"run_executebuiltin=PlayMedia(plugin://plugin.video.tube_er/?action=server_manage)\")",
+        "icon": "special://home/media/PLAY-THEME/icons-bw/TUBE-ER---TRANSPARENT-VIDEO.webp",
+        "target": ""
+    }
+]

@@ -1,0 +1,146 @@
+[
+    {
+        "label": "|[COLOR limegreen]► [/COLOR] [ [COLOR darkorange]S-F[/COLOR]  ADDONS ]",
+        "path": "Custom_Submenu",
+        "icon": "special://home/media/PLAY-THEME/icons/VARIOUZ/MAIN--PLAY-ER.webp",
+        "target": "",
+        "submenu": [
+            {
+                "label": "[COLOR white]OPEN  [/COLOR][COLOR orange]| PLAY.ER |[/COLOR]",
+                "path": "plugin://plugin.video.play_er",
+                "icon": "special://home/media/PLAY-THEME/icons-bw/PLAY-ER---TRANSPARENT-VIDEO.webp",
+                "target": "videos"
+            },
+            {
+                "label": "[COLOR white]OPEN  [/COLOR][COLOR orange]| TUBE.ER |[/COLOR]",
+                "path": "plugin://plugin.video.tube_er",
+                "icon": "special://home/media/PLAY-THEME/icons-bw/TUBE-ER---TRANSPARENT-VIDEO.webp",
+                "target": "videos"
+            }
+        ]
+    },
+    {
+        "label": "|[COLOR limegreen]► [/COLOR] [ TUBE-SHORT ]",
+        "path": "Custom_Submenu",
+        "icon": "special://home/media/PLAY-THEME/icons-bw/TUBE-ER---TRANSPARENT-VIDEO.webp",
+        "target": "",
+        "submenu": [
+            {
+                "label": "[COLOR white][B]  RADIO : [/COLOR][COLOR orange]ZMRDHAUS[/B][/COLOR]",
+                "path": "plugin://plugin.video.tube_er/?action=tubehaus_music",
+                "icon": "special://skin/extras/icons/radio.png",
+                "target": "videos"
+            },
+            {
+                "label": "[COLOR white][B]  RADIO : [/COLOR][COLOR orange]SHUFFLE[/B][/COLOR]",
+                "path": "PlayMedia(plugin://plugin.video.tube_er/?action=gen_playlist&mode=pool)",
+                "icon": "special://skin/extras/icons/radio.png",
+                "target": ""
+            },
+            {
+                "label": "[B][COLOR white][[COLOR orange]  NOVÉ HLEDÁNÍ  [/COLOR][COLOR white]][/COLOR][/B]",
+                "path": "plugin://plugin.video.tube_er/?action=search&new=True",
+                "icon": "special://skin/extras/icons/search.png",
+                "target": "videos"
+            },
+            {
+                "label": "[COLOR white]|[/COLOR][COLOR red]►[/COLOR][COLOR orange][B]  MÉ KANÁLY[/B][/COLOR]",
+                "path": "plugin://plugin.video.tube_er/?action=channels",
+                "icon": "special://skin/extras/icons/youtube.png",
+                "target": "videos"
+            },
+            {
+                "label": "[COLOR white]|[/COLOR][COLOR orange]►[/COLOR][COLOR white][B]  KNIHOVNA[/B][/COLOR]",
+                "path": "plugin://plugin.video.tube_er/?action=local_playlists",
+                "icon": "special://skin/extras/icons/bookmark.png",
+                "target": "videos"
+            },
+            {
+                "label": "[COLOR white]|[/COLOR][COLOR orange]►[/COLOR][COLOR white][B]  PLAYLIST[/B][/COLOR]",
+                "path": "plugin://plugin.video.tube_er/?action=user_playlists",
+                "icon": "special://skin/extras/icons/playlist.png",
+                "target": "videos"
+            },
+            {
+                "label": "[COLOR white]|[/COLOR][COLOR orange]►[/COLOR][COLOR white][B]  OBLÍBENÉ[/B][/COLOR]",
+                "path": "plugin://plugin.video.tube_er/?action=liked_playlist",
+                "icon": "special://skin/extras/icons/favourites.png",
+                "target": "videos"
+            }
+        ]
+    },
+    {
+        "label": "|[COLOR limegreen]► [/COLOR] [ WATCH-PLAY ]",
+        "path": "Custom_Submenu",
+        "icon": "special://home/media/PLAY-THEME/icons-bw/PLAY-ER---TRANSPARENT-VIDEO.webp",
+        "target": "",
+        "submenu": [
+            {
+                "label": "[COLOR orange]► [/COLOR][COLOR white][ PLAY-BACK ][/COLOR]",
+                "path": "plugin://plugin.video.play_er/?action=playback_history&name=&type=",
+                "icon": "special://home/media/PLAY-THEME/icons-bw/PLAY-ER---TRANSPARENT-VIDEO.webp",
+                "target": "videos"
+            },
+            {
+                "label": "[COLOR orange]►   PLAY-MOVIE [/COLOR]",
+                "path": "plugin://plugin.video.play_er/?action=list_recommendations_from_history&name=list_recommendations_from_history_quick_play&type=",
+                "icon": "special://skin/extras/icons/playlist.png",
+                "target": "videos"
+            },
+            {
+                "label": "[COLOR orange]►   PLAY-SHOW [/COLOR]",
+                "path": "plugin://plugin.video.play_er/?action=list_recommendations_from_history_series&name=list_recommendations_from_history_series_quick_play&type=",
+                "icon": "special://skin/extras/icons/playlist.png",
+                "target": "videos"
+            },
+            {
+                "label": "[COLOR orange]► [/COLOR][COLOR white][ WATCH-LATER ][/COLOR]",
+                "path": "plugin://plugin.video.play_er/?action=list_watch_later&name=&type=",
+                "icon": "special://home/media/PLAY-THEME/icons-bw/PLAY-ER---TRANSPARENT-VIDEO.webp",
+                "target": "videos"
+            },
+            {
+                "label": "[COLOR orange]►   WATCH-MOVIE [/COLOR]",
+                "path": "plugin://plugin.video.play_er/?action=list_recommendations_from_watch_later&name=list_recommendations_from_watch_later_quick_play&type=",
+                "icon": "special://skin/extras/icons/playlist.png",
+                "target": "videos"
+            },
+            {
+                "label": "[COLOR orange]►   WATCH-SHOW [/COLOR]",
+                "path": "plugin://plugin.video.play_er/?action=list_recommendations_from_watch_later_series&name=list_recommendations_from_watch_later_series_quick_play&type=",
+                "icon": "special://skin/extras/icons/playlist.png",
+                "target": "videos"
+            }
+        ]
+    },
+    {
+        "label": "|[COLOR limegreen]► [/COLOR] [ SERVER-HLEDAT ]",
+        "icon": "special://skin/extras/icons/search.png",
+        "path": "plugin://plugin.video.play_er/?action=listing_search",
+        "target": "videos"
+    },
+    {
+        "label": "[COLOR orange][ TMDB | HELPER ][/COLOR]",
+        "path": "plugin://plugin.video.themoviedb.helper",
+        "icon": "special://skin/extras/icons/tmdb.png",
+        "target": "videos"
+    },
+    {
+        "label": "[COLOR orange]| TMDB | [/COLOR] FILMY",
+        "path": "plugin://plugin.video.play_er/?action=listing_movie_category&name=&type=",
+        "icon": "special://skin/extras/icons/film.png",
+        "target": "videos"
+    },
+    {
+        "label": "[COLOR orange]| TMDB | [/COLOR] SERIÁLY",
+        "path": "plugin://plugin.video.play_er/?action=listing_serie_category&name=&type=",
+        "icon": "special://skin/extras/icons/film.png",
+        "target": "videos"
+    },
+    {
+        "label": "[COLOR orange]| TMDB | [/COLOR] NÁHODNÉ",
+        "path": "plugin://plugin.video.play_er/?action=list_random_genre&type=movie&page=1",
+        "icon": "special://home/addons/plugin.video.play_er/resources/icons/MOVIE.webp",
+        "target": "videos"
+    }
+]

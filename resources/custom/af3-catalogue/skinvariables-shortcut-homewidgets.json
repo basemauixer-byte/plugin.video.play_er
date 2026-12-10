@@ -1,0 +1,38 @@
+[
+    {
+        "label": "$ADDON[plugin.video.play_er 33056]",
+        "icon": "",
+        "path": "plugin://plugin.video.play_er/?action=continue_trigger_main&is_widget=true",
+        "target": "videos",
+        "widget_style": "Poster"
+    },
+    {
+        "label": "$ADDON[plugin.video.play_er 33057]",
+        "icon": "",
+        "path": "plugin://plugin.video.play_er/?action=trakt_in_progress&category=movies&is_widget=true",
+        "target": "videos",
+        "widget_style": "Timeline",
+        "widget_sortby": "default"
+    },
+    {
+        "label": "$ADDON[plugin.video.play_er 33059]",
+        "icon": "",
+        "path": "plugin://plugin.video.play_er/?action=trakt_in_progress&category=episodes&is_widget=true",
+        "target": "videos",
+        "widget_style": "Poster"
+    },
+    {
+        "label": "$ADDON[plugin.video.play_er 33061]",
+        "icon": "",
+        "path": "plugin://plugin.video.play_er/?action=playback_history&is_widget=true",
+        "target": "videos",
+        "widget_style": "Poster"
+    },
+    {
+        "label": "$ADDON[plugin.video.play_er 33062]",
+        "icon": "",
+        "path": "plugin://plugin.video.play_er/?action=list_recommendations_from_history&is_widget=true",
+        "target": "videos",
+        "widget_style": "Poster"
+    }
+]

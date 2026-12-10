@@ -1,0 +1,37 @@
+[
+    {
+        "label": "$ADDON[plugin.video.play_er 33064]",
+        "icon": "",
+        "path": "plugin://plugin.video.play_er/?action=listing_trending&type=movie&page=1&time_window=week&is_widget=true",
+        "target": "videos",
+        "widget_style": "Poster"
+    },
+    {
+        "label": "$ADDON[plugin.video.play_er 33065]",
+        "icon": "",
+        "path": "plugin://plugin.video.play_er/?action=listing_now_playing&type=movie&page=1&is_widget=true",
+        "target": "videos",
+        "widget_style": "Poster"
+    },
+    {
+        "label": "$ADDON[plugin.video.play_er 33066]",
+        "icon": "",
+        "path": "plugin://plugin.video.play_er/?action=listing_upcoming&type=movie&page=1&is_widget=true",
+        "target": "videos",
+        "widget_style": "Poster"
+    },
+    {
+        "label": "$ADDON[plugin.video.play_er 33067]",
+        "icon": "",
+        "path": "plugin://plugin.video.play_er/?action=listing_top_rated&type=movie&page=1&is_widget=true",
+        "target": "videos",
+        "widget_style": "Poster"
+    },
+    {
+        "label": "$ADDON[plugin.video.play_er 33068]",
+        "icon": "",
+        "path": "plugin://plugin.video.play_er/?action=listing_discover&type=movie&page=1&days=365&min_votes=100&sort=vote_average.desc&widget_limit=12&is_widget=true",
+        "target": "videos",
+        "widget_style": "Poster"
+    }
+]

@@ -1,0 +1,39 @@
+[
+    {
+        "label": "NASTAVENÍ KODI",
+        "path": "ActivateWindow(settings)",
+        "icon": "special://skin/extras/icons/bars.png",
+        "target": ""
+    },
+    {
+        "label": "OBLÍBENÉ POLOŽKY",
+        "path": "ActivateWindow(1160)",
+        "icon": "special://skin/extras/icons/heart.png",
+        "target": ""
+    },
+    {
+        "label": "SPRÁVCE ADD-ONS",
+        "path": "ActivateWindow(addonbrowser)",
+        "icon": "special://skin/extras/icons/addons.png",
+        "target": ""
+    },
+    {
+        "label": "NASTAVENÍ THEME",
+        "path": "ActivateWindow(skinsettings)",
+        "icon": "special://home/media/PLAY-THEME/icons-bw/PLAY-ER---TRANSPARENT-VIDEO.webp",
+        "target": ""
+    },
+    {
+        "icon": "special://skin/extras/icons/filebox.png",
+        "label": "SPRÁVCE SOUBORŮ",
+        "path": "ActivateWindow(filemanager)",
+        "target": "",
+        "disabled": ""
+    },
+    {
+        "icon": "special://skin/extras/icons/right-to-bracket.png",
+        "label": "[B][COLOR red][ [/COLOR][COLOR orange] UKONČIT / EXIT [/COLOR][COLOR red] ][/COLOR][/B]",
+        "path": "Quit",
+        "target": ""
+    }
+]

@@ -1,0 +1,14 @@
+{
+    "skin": {
+        "TMDbHelper.EnableData": false,
+        "TMDbHelper.Service": false,
+        "TMDbHelper.EnableCurrentWindowImages": false,
+        "TMDbHelper.DisableExtendedProperties": true
+    },
+    "tmdb_helper": {
+        "use_online_artwork": false,
+        "fanarttv_lookup": false,
+        "language_lookup": false,
+        "trakt_cacheownlists": true
+    }
+}
